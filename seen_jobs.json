@@ -4866,10 +4866,10 @@
   "WN::https://www.workingnomads.com/job/go/2019516/": {
     "title": "QA Testers Wanted to Jump on an AI Assistant project @ Tester Work",
     "score": 0,
-    "why": "This is a QA testing role for an AI assistant project, which does not involve UI architecture or development.",
-    "gap": "No Angular/TypeScript requirement",
-    "first_seen": "2026-11-14",
-    "suppress_until": "2026-11-28"
+    "why": "This is a QA Tester role for an AI Assistant project, which does not involve Angular or TypeScript development.",
+    "gap": "Not a UI/Frontend role",
+    "first_seen": "2026-11-29",
+    "suppress_until": "2026-12-13"
   },
   "WWR::https://weworkremotely.com/remote-jobs/oportun-senior-data-engineer-capital-markets-r13923": {
     "title": "Oportun: Senior Data Engineer - Capital Markets (R13923)",
@@ -5366,5 +5366,21 @@
     "gap": "Not a technical UI/Angular role",
     "first_seen": "2026-11-28",
     "suppress_until": "2026-12-12"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer": {
+    "title": "Lemon.io: Senior Magento Developer",
+    "score": 0,
+    "why": "The role is a Senior Magento Developer, which focuses on PHP e\u2011commerce development and does not require Angular or TypeScript.",
+    "gap": "No Angular/TypeScript requirement",
+    "first_seen": "2026-11-29",
+    "suppress_until": "2026-12-13"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert": {
+    "title": "Toptal: CAD scripting Expert",
+    "score": 0,
+    "why": "The position is a CAD Scripting Expert, a specialized engineering role unrelated to frontend UI development.",
+    "gap": "Not a UI/Frontend role",
+    "first_seen": "2026-11-29",
+    "suppress_until": "2026-12-13"
   }
 }
