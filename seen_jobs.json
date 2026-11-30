@@ -5382,5 +5382,21 @@
     "gap": "Not a UI/Frontend role",
     "first_seen": "2026-11-29",
     "suppress_until": "2026-12-13"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/proarch-data-platform-architect": {
+    "title": "ProArch: Data Platform Architect",
+    "score": 0,
+    "why": "The Data Platform Architect role centers on backend/data engineering and does not require Angular or TypeScript expertise.",
+    "gap": "No Angular/TypeScript requirement",
+    "first_seen": "2026-11-30",
+    "suppress_until": "2026-12-14"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/proarch-business-system-analyst": {
+    "title": "ProArch: Business System Analyst",
+    "score": 0,
+    "why": "The Business System Analyst position is focused on analysis and business processes, with no frontend Angular/TypeScript responsibilities.",
+    "gap": "No Angular/TypeScript requirement",
+    "first_seen": "2026-11-30",
+    "suppress_until": "2026-12-14"
   }
 }
