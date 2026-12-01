@@ -5398,5 +5398,29 @@
     "gap": "No Angular/TypeScript requirement",
     "first_seen": "2026-11-30",
     "suppress_until": "2026-12-14"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting": {
+    "title": "Sezzle: Senior Data Engineer, Credit Reporting",
+    "score": 0,
+    "why": "The position is a Senior Data Engineer role focused on credit reporting with no frontend, Angular, or TypeScript responsibilities.",
+    "gap": "No UI/Angular requirements",
+    "first_seen": "2026-12-01",
+    "suppress_until": "2026-12-15"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/university-of-the-people-adjunct-instructor-multiple-disciplines": {
+    "title": "University of the People: Adjunct Instructor - Multiple Disciplines",
+    "score": 0,
+    "why": "This is an Adjunct Instructor role covering multiple academic disciplines, unrelated to UI development or Angular/TypeScript work.",
+    "gap": "No UI/Angular responsibilities",
+    "first_seen": "2026-12-01",
+    "suppress_until": "2026-12-15"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/changing-lives-productions-llc-assistant-editor": {
+    "title": "Changing Lives Productions LLC: Assistant Editor",
+    "score": 0,
+    "why": "The Assistant Editor position is a media editing job that does not involve software development, frontend work, or Angular/TypeScript.",
+    "gap": "No UI/Angular responsibilities",
+    "first_seen": "2026-12-01",
+    "suppress_until": "2026-12-15"
   }
 }
