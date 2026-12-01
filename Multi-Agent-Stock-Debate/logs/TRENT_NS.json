@@ -1652,7 +1652,11 @@
       "direction_correct": false,
       "error_pct": 2.72
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 3273.0,
+      "direction_correct": true,
+      "error_pct": 0.71
+    }
   },
   {
     "date": "2026-11-20",
@@ -1677,7 +1681,11 @@
       "direction_correct": true,
       "error_pct": 0.25
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 3309.0,
+      "direction_correct": false,
+      "error_pct": 4.06
+    }
   },
   {
     "date": "2026-11-24",
@@ -1772,7 +1780,11 @@
       "Risk": "Portfolio constraints limit position size; shorting would violate limits; existing exposure is zero, so holding is safest."
     },
     "corrections_made": "None",
-    "verified_next_day": null,
+    "verified_next_day": {
+      "actual_price": 3273.0,
+      "direction_correct": false,
+      "error_pct": -1.42
+    },
     "verified_next_week": null
   },
   {
@@ -1793,6 +1805,31 @@
       "Risk": "Limited exposure (2% of portfolio), tight stop below 20\u2011day SMA, low volatility reduces downside risk; however high valuation remains a concern."
     },
     "corrections_made": "Corrected share calculation (0.61 shares instead of 61), clarified portfolio exposure numbers (2% of \u20b9100,000 = \u20b92,000), adjusted predicted next\u2011day and next\u2011week prices to reflect realistic short\u2011term upside based on current technicals.",
+    "verified_next_day": {
+      "actual_price": 3309.0,
+      "direction_correct": true,
+      "error_pct": 0.58
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-01",
+    "price_at_prediction": 3309.0,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 3315.0,
+    "predicted_next_week_price": 3350.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "High valuation multiples (trailing P/E 93, forward P/E 65) and modest dividend yield suggest limited upside; strong profitability but price may be over\u2011extended.",
+      "Technical": "Price above 20\u2011 and 50\u2011day SMAs and bullish MACD, but RSI near 69 indicates potential short\u2011term pullback; overall trend remains positive but caution warranted.",
+      "Sentiment": "No recent news; sentiment neutral.",
+      "Bull": "Strong short\u2011term trend, solid margins, and low volatility support a bullish bias.",
+      "Bear": "High multiples and near over\u2011bought RSI raise risk of correction; limited upside for large cap.",
+      "Risk": "Portfolio constraint limits position size; high valuation increases downside risk."
+    },
+    "corrections_made": "none",
     "verified_next_day": null,
     "verified_next_week": null
   }

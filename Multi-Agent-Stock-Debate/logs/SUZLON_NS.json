@@ -1598,7 +1598,11 @@
       "direction_correct": true,
       "error_pct": -1.75
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 36.65,
+      "direction_correct": true,
+      "error_pct": 1.81
+    }
   },
   {
     "date": "2026-11-24",
@@ -1623,7 +1627,11 @@
       "direction_correct": true,
       "error_pct": -1.01
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 36.65,
+      "direction_correct": true,
+      "error_pct": 3.24
+    }
   },
   {
     "date": "2026-11-24",
@@ -1648,7 +1656,11 @@
       "direction_correct": false,
       "error_pct": 1.77
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 36.65,
+      "direction_correct": false,
+      "error_pct": 4.71
+    }
   },
   {
     "date": "2026-11-25",
@@ -1693,7 +1705,11 @@
       "Risk": "Portfolio exposure is capped at 5%; given the mixed signals and moderate track record accuracy, a conservative hold is prudent."
     },
     "corrections_made": "Revised recommendation to HOLD based on bearish technicals and high leverage; adjusted next\u2011day and next\u2011week price targets to reflect modest upside potential.",
-    "verified_next_day": null,
+    "verified_next_day": {
+      "actual_price": 36.38,
+      "direction_correct": false,
+      "error_pct": 1.62
+    },
     "verified_next_week": null
   },
   {
@@ -1714,6 +1730,31 @@
       "Risk": "Portfolio constraints allow up to 5% exposure; however, given the weak technicals and high debt, a conservative approach is warranted."
     },
     "corrections_made": "Revised recommendation to HOLD based on bearish technicals and high debt; adjusted predicted prices to reflect recent downtrend; removed over\u2011optimistic entry logic from trade proposal.",
+    "verified_next_day": {
+      "actual_price": 36.65,
+      "direction_correct": false,
+      "error_pct": 2.09
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-01",
+    "price_at_prediction": 36.65,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 35.8,
+    "predicted_next_week_price": 37.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "Strong revenue growth and profit margin but high debt-to-equity (6.55) and zero dividend yield raise credit risk; forward P/E modest but valuation still above book value.",
+      "Technical": "Price below 20\u2011day and 50\u2011day SMAs, RSI just under 30, negative MACD; 3\u2011month loss 21.7% and low volatility suggest weak momentum and limited upside in short term.",
+      "Sentiment": "Positive headlines on orders and blade\u2011plant, but overall market sentiment remains cautious; no clear catalyst imminent.",
+      "Bull": "Potential rebound if RSI recovers and orders materialize, but current technicals do not support a near\u2011term rally.",
+      "Bear": "Downtrend continues, high leverage could hurt if earnings miss forward P/E; volatility low limits rapid reversal.",
+      "Risk": "Portfolio constraints limit exposure; past accuracy for this ticker is only 57% next\u2011day, 50% next\u2011week, so a conservative stance is warranted."
+    },
+    "corrections_made": "Overrode Executor\u2019s bullish trade proposal and position sizing; corrected stop\u2011loss logic (should be below current price, not above); acknowledged portfolio cap of 5% and adjusted recommendation to HOLD.",
     "verified_next_day": null,
     "verified_next_week": null
   }

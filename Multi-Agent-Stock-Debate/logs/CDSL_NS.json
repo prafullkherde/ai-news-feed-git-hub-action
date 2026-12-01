@@ -1631,7 +1631,11 @@
       "direction_correct": false,
       "error_pct": 1.78
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 1453.0,
+      "direction_correct": false,
+      "error_pct": 4.53
+    }
   },
   {
     "date": "2026-11-20",
@@ -1656,7 +1660,11 @@
       "direction_correct": true,
       "error_pct": -1.06
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 1478.0,
+      "direction_correct": false,
+      "error_pct": 4.45
+    }
   },
   {
     "date": "2026-11-24",
@@ -1751,7 +1759,11 @@
       "Risk": "Portfolio constraints prohibit a meaningful position; high valuation and limited momentum increase risk of a pullback."
     },
     "corrections_made": "Corrected the trade proposal to reflect portfolio constraints (cannot allocate 2% of a \u20b9100,000 portfolio to CDSL.NS); adjusted confidence to Medium based on mixed signals; provided realistic price predictions instead of speculative targets.",
-    "verified_next_day": null,
+    "verified_next_day": {
+      "actual_price": 1453.0,
+      "direction_correct": true,
+      "error_pct": 2.32
+    },
     "verified_next_week": null
   },
   {
@@ -1772,6 +1784,31 @@
       "Risk": "Limited upside cushion before resistance; high valuation may not sustain; over\u2011bought RSI increases probability of a short\u2011term correction."
     },
     "corrections_made": "Adjusted recommendation from BUY to HOLD due to high valuation and over\u2011bought technicals; reduced position size to 0% per portfolio constraints; corrected predicted prices to reflect modest upside.",
+    "verified_next_day": {
+      "actual_price": 1478.0,
+      "direction_correct": false,
+      "error_pct": 3.72
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-01",
+    "price_at_prediction": 1478.0,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 1470.0,
+    "predicted_next_week_price": 1490.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "High valuation metrics (P/E, P/B) and modest growth suggest limited upside; strong profitability but over\u2011priced relative to peers.",
+      "Technical": "Stock is overbought (RSI 74), above SMA20/50 but with low volatility; risk of short\u2011term pullback but no clear reversal signal.",
+      "Sentiment": "Mixed headlines; earnings positive but regulatory penalty and price\u2011slide analysis add downside risk; overall neutral sentiment.",
+      "Bull": "Strong fundamentals and bullish price action could support a modest rally, but valuation is a drag.",
+      "Bear": "Overvaluation, overbought RSI, and regulatory risk could trigger a correction; recent price weakness noted.",
+      "Risk": "Portfolio constraint violated in trade proposal; short position would exceed 5% exposure; volatility low but overbought condition increases downside risk."
+    },
+    "corrections_made": "Fixed portfolio exposure inconsistency (proposal exceeded 5% limit); acknowledged lack of clear technical reversal; noted overvaluation concerns; adjusted recommendation to HOLD instead of short.",
     "verified_next_day": null,
     "verified_next_week": null
   }

@@ -1555,7 +1555,11 @@
       "direction_correct": false,
       "error_pct": 1.04
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 307.34,
+      "direction_correct": false,
+      "error_pct": 5.07
+    }
   },
   {
     "date": "2026-11-20",
@@ -1675,7 +1679,11 @@
       "Risk": "Given the track record (58% next\u2011day, 49% next\u2011week accuracy) and the weak technical signals, the risk of a short\u2011term move against the current price is significant. No new position is warranted to avoid unnecessary exposure."
     },
     "corrections_made": "Overstated bullish case by implying a near\u2011term rebound solely on 20\u2011day SMA proximity; corrected to reflect weak MACD and negative trend. Removed unsupported claim that PE of 30.52 is 'modest for growth\u2011oriented Indian market'; noted lack of other fundamentals. Adjusted recommendation to HOLD and set position pct to 0.",
-    "verified_next_day": null,
+    "verified_next_day": {
+      "actual_price": 307.34,
+      "direction_correct": false,
+      "error_pct": 5.07
+    },
     "verified_next_week": null
   },
   {
@@ -1696,6 +1704,27 @@
       "Risk": "Portfolio constraint limits position to 5\u202f% of $100,000; current proposal would exceed this by far; volatility modest but recent trend weak."
     },
     "corrections_made": "Corrected trade size to comply with 5\u202f% portfolio limit; noted lack of fundamental data beyond trailing P/E; emphasized portfolio constraint violation.",
+    "verified_next_day": null,
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-01",
+    "price_at_prediction": 307.34,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 309.0,
+    "predicted_next_week_price": 312.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "Trailing PE of 30.98 is moderate but lack of other metrics limits assessment; no clear value or growth signal.",
+      "Technical": "Price trades above 20\u2011day SMA and MACD is above signal, indicating short\u2011term bullishness, yet it is below 50\u2011day SMA and has a 3\u2011month decline, suggesting caution.",
+      "Sentiment": "No recent news; sentiment neutral.",
+      "Bull": "Bullish crossover and upside to 50\u2011day SMA.",
+      "Bear": "Bear case mis\u2011stated 20\u2011day SMA position; overall downside risk remains due to recent decline.",
+      "Risk": "Limited upside potential and modest volatility; risk of reversal if 50\u2011day SMA holds as resistance."
+    },
+    "corrections_made": "Corrected Bear Case mis\u2011statement of 20\u2011day SMA position; noted that MACD is above signal, not below; adjusted risk\u2011reward assessment accordingly.",
     "verified_next_day": null,
     "verified_next_week": null
   }
