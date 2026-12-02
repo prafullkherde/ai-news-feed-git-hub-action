@@ -1685,7 +1685,11 @@
       "direction_correct": false,
       "error_pct": 1.65
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 35.63,
+      "direction_correct": true,
+      "error_pct": 2.09
+    }
   },
   {
     "date": "2026-11-26",
@@ -1755,6 +1759,31 @@
       "Risk": "Portfolio constraints limit exposure; past accuracy for this ticker is only 57% next\u2011day, 50% next\u2011week, so a conservative stance is warranted."
     },
     "corrections_made": "Overrode Executor\u2019s bullish trade proposal and position sizing; corrected stop\u2011loss logic (should be below current price, not above); acknowledged portfolio cap of 5% and adjusted recommendation to HOLD.",
+    "verified_next_day": {
+      "actual_price": 35.63,
+      "direction_correct": true,
+      "error_pct": -0.47
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-02",
+    "price_at_prediction": 35.63,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 35.7,
+    "predicted_next_week_price": 35.4,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "Strong revenue growth and profit margins but high debt-to-equity and P/B above industry average suggest valuation may be stretched; forward PE is modest but not a clear upside driver.",
+      "Technical": "Price below both 20\u2011 and 50\u2011day SMAs, RSI under 30 (oversold) but no clear bullish reversal; MACD slightly above signal but still negative; 3\u2011month decline of 23.85% indicates continuing downtrend.",
+      "Sentiment": "Positive project wins provide potential upside, yet headline volume is limited and market sentiment remains mixed; no clear consensus for a breakout.",
+      "Bull": "Oversold RSI and MACD cross could trigger a short\u2011term rebound, but the magnitude is uncertain and would need a significant reversal to reach recent lows.",
+      "Bear": "High leverage, declining price trend, and low volatility suggest limited room for further decline; risk of a quick rebound exists.",
+      "Risk": "Portfolio constraints limit position size; shorting would expose to unlimited downside risk; current volatility is modest, so a 5% target may be overly aggressive."
+    },
+    "corrections_made": "Adjusted recommendation to HOLD based on high debt, valuation stretch, and limited technical reversal evidence; removed over\u2011optimistic short proposal that violated portfolio constraints.",
     "verified_next_day": null,
     "verified_next_week": null
   }

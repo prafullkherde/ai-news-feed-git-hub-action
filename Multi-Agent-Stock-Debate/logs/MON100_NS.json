@@ -1584,7 +1584,11 @@
       "direction_correct": true,
       "error_pct": 0.67
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 306.24,
+      "direction_correct": false,
+      "error_pct": 5.6
+    }
   },
   {
     "date": "2026-11-24",
@@ -1609,7 +1613,11 @@
       "direction_correct": true,
       "error_pct": -0.33
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 303.31,
+      "direction_correct": false,
+      "error_pct": 4.59
+    }
   },
   {
     "date": "2026-11-24",
@@ -1634,7 +1642,11 @@
       "direction_correct": true,
       "error_pct": -0.33
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 303.31,
+      "direction_correct": false,
+      "error_pct": 4.59
+    }
   },
   {
     "date": "2026-11-25",
@@ -1659,7 +1671,11 @@
       "direction_correct": false,
       "error_pct": 3.16
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 300.35,
+      "direction_correct": false,
+      "error_pct": 5.39
+    }
   },
   {
     "date": "2026-11-26",
@@ -1704,7 +1720,11 @@
       "Risk": "Portfolio constraint limits position to 5\u202f% of $100,000; current proposal would exceed this by far; volatility modest but recent trend weak."
     },
     "corrections_made": "Corrected trade size to comply with 5\u202f% portfolio limit; noted lack of fundamental data beyond trailing P/E; emphasized portfolio constraint violation.",
-    "verified_next_day": null,
+    "verified_next_day": {
+      "actual_price": 306.24,
+      "direction_correct": false,
+      "error_pct": 2.59
+    },
     "verified_next_week": null
   },
   {
@@ -1725,6 +1745,31 @@
       "Risk": "Limited upside potential and modest volatility; risk of reversal if 50\u2011day SMA holds as resistance."
     },
     "corrections_made": "Corrected Bear Case mis\u2011statement of 20\u2011day SMA position; noted that MACD is above signal, not below; adjusted risk\u2011reward assessment accordingly.",
+    "verified_next_day": {
+      "actual_price": 300.35,
+      "direction_correct": false,
+      "error_pct": -2.8
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-02",
+    "price_at_prediction": 300.35,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 299.0,
+    "predicted_next_week_price": 295.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "Trailing P/E of 30.38 is high relative to market average, but lack of other fundamentals limits valuation insight; no clear upside catalyst.",
+      "Technical": "Price below 50\u2011day SMA and MACD below signal line indicate medium\u2011term weakness; 20\u2011day SMA support is weak and RSI near neutral; overall trend bearish.",
+      "Sentiment": "No recent news; sentiment neutral.",
+      "Bull": "Short\u2011term support at 20\u2011day SMA could provide a small rebound, but not enough to overcome longer\u2011term downtrend.",
+      "Bear": "Price below 50\u2011day SMA, negative MACD, 3\u2011month decline, and high valuation suggest continued weakness.",
+      "Risk": "Portfolio constraints prohibit large position; past prediction accuracy is low (53% next\u2011day, 42% next\u2011week), so conservative stance advised."
+    },
+    "corrections_made": "Revised recommendation to HOLD based on portfolio limits and low historical accuracy; adjusted price targets to reflect modest downward bias; removed over\u2011ambitious short trade proposal.",
     "verified_next_day": null,
     "verified_next_week": null
   }

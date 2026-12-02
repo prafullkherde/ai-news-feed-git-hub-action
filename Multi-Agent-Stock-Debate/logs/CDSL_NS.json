@@ -1689,7 +1689,11 @@
       "direction_correct": true,
       "error_pct": -0.84
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 1462.6,
+      "direction_correct": false,
+      "error_pct": 3.73
+    }
   },
   {
     "date": "2026-11-24",
@@ -1714,7 +1718,11 @@
       "direction_correct": false,
       "error_pct": 1.65
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 1462.6,
+      "direction_correct": false,
+      "error_pct": 5.99
+    }
   },
   {
     "date": "2026-11-25",
@@ -1739,7 +1747,11 @@
       "direction_correct": false,
       "error_pct": 4.42
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 1425.0,
+      "direction_correct": true,
+      "error_pct": 1.79
+    }
   },
   {
     "date": "2026-11-26",
@@ -1809,6 +1821,31 @@
       "Risk": "Portfolio constraint violated in trade proposal; short position would exceed 5% exposure; volatility low but overbought condition increases downside risk."
     },
     "corrections_made": "Fixed portfolio exposure inconsistency (proposal exceeded 5% limit); acknowledged lack of clear technical reversal; noted overvaluation concerns; adjusted recommendation to HOLD instead of short.",
+    "verified_next_day": {
+      "actual_price": 1425.0,
+      "direction_correct": true,
+      "error_pct": -3.06
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-02",
+    "price_at_prediction": 1425.0,
+    "recommendation": "HOLD",
+    "confidence": "Low",
+    "predicted_next_day_price": 1420.0,
+    "predicted_next_week_price": 1435.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "The forward P/E of 47.12 and high price\u2011to\u2011book of 15.01 suggest the stock is still overvalued relative to peers; profit margins and ROE are strong but revenue growth is modest. No clear earnings catalyst is imminent.",
+      "Technical": "Price is only marginally above the 20\u2011day SMA and MACD is barely above signal, indicating weak bullish momentum. RSI is neutral and volatility is low, implying limited upside potential.",
+      "Sentiment": "Mixed headlines with regulatory concerns; no strong positive sentiment trend.",
+      "Bull": "Forward P/E lower than trailing, but still high; slight technical upside not compelling.",
+      "Bear": "High valuation multiples, low 3\u2011month return, low volatility, regulatory risk; these factors outweigh modest fundamentals.",
+      "Risk": "Portfolio exposure is currently 0%; adding a position would use up 5% limit with little upside, increasing risk without clear justification."
+    },
+    "corrections_made": "Overstated bullish technicals and valuation discount; adjusted predictions to reflect weak momentum and high valuation.",
     "verified_next_day": null,
     "verified_next_week": null
   }

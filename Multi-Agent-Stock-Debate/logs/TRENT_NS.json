@@ -1710,7 +1710,11 @@
       "direction_correct": false,
       "error_pct": 2.46
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 3325.0,
+      "direction_correct": true,
+      "error_pct": 0.76
+    }
   },
   {
     "date": "2026-11-24",
@@ -1735,7 +1739,11 @@
       "direction_correct": true,
       "error_pct": 3.09
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 3325.0,
+      "direction_correct": true,
+      "error_pct": 0.76
+    }
   },
   {
     "date": "2026-11-25",
@@ -1760,7 +1768,11 @@
       "direction_correct": true,
       "error_pct": 1.32
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 3450.0,
+      "direction_correct": true,
+      "error_pct": 2.07
+    }
   },
   {
     "date": "2026-11-26",
@@ -1830,6 +1842,31 @@
       "Risk": "Portfolio constraint limits position size; high valuation increases downside risk."
     },
     "corrections_made": "none",
+    "verified_next_day": {
+      "actual_price": 3450.0,
+      "direction_correct": true,
+      "error_pct": 4.07
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-02",
+    "price_at_prediction": 3450.0,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 3475.0,
+    "predicted_next_week_price": 3600.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "High valuation multiples (trailing PE 97, forward PE 67) and low dividend yield suggest overvaluation; modest profit margin and debt-to-equity are acceptable but not compelling for a buy.",
+      "Technical": "Price is well above 20\u2011 and 50\u2011day SMAs and RSI is 68.7, close to overbought; MACD positive but the gap to signal is modest; volatility is low, limiting upside potential.",
+      "Sentiment": "No recent news; sentiment neutral.",
+      "Bull": "Strong short\u2011term momentum and recent 3\u2011month gain support a bullish case, but valuation concerns temper enthusiasm.",
+      "Bear": "Valuation multiples and proximity to RSI 70 raise risk of reversal; limited upside before correction.",
+      "Risk": "Portfolio constraint prohibits any significant position; risk of overexposure is high."
+    },
+    "corrections_made": "Fixed the erroneous trade size claim (1,000 shares would cost 3.45M INR, far above the 5% cap); clarified that the trade proposal is infeasible under the portfolio rules.",
     "verified_next_day": null,
     "verified_next_week": null
   }
