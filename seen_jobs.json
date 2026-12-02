@@ -4994,10 +4994,10 @@
   "WN::https://www.workingnomads.com/job/go/2027058/": {
     "title": "Video Creator (100% remote) @ Marker Video",
     "score": 0,
-    "why": "Video Creator is a creative production role, not a senior UI engineering position.",
-    "gap": "Non\u2011technical, non\u2011frontend role",
-    "first_seen": "2026-11-17",
-    "suppress_until": "2026-12-01"
+    "why": "The Video Creator role is a creative/media position and does not involve software development or UI work.",
+    "gap": "Not a development role",
+    "first_seen": "2026-12-02",
+    "suppress_until": "2026-12-16"
   },
   "WWR::https://weworkremotely.com/remote-jobs/stockx-category-manager-sneakers": {
     "title": "StockX: Category Manager - Sneakers",
@@ -5422,5 +5422,37 @@
     "gap": "No UI/Angular responsibilities",
     "first_seen": "2026-12-01",
     "suppress_until": "2026-12-15"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/boulevard-staff-software-engineer-ecosystem": {
+    "title": "Boulevard: Staff Software Engineer, Ecosystem",
+    "score": 0,
+    "why": "The Staff Software Engineer, Ecosystem role does not explicitly require Angular or TypeScript and appears to be a broader engineering position rather than a UI\u2011focused role.",
+    "gap": "No Angular/TypeScript requirement",
+    "first_seen": "2026-12-02",
+    "suppress_until": "2026-12-16"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting": {
+    "title": "Sezzle: Data Engineer II, Credit Reporting",
+    "score": 0,
+    "why": "The Data Engineer II, Credit Reporting position is a pure data/backend role with no frontend responsibilities.",
+    "gap": "Not a UI/frontend role",
+    "first_seen": "2026-12-02",
+    "suppress_until": "2026-12-16"
+  },
+  "WN::https://www.workingnomads.com/job/go/2065530/": {
+    "title": "Personalized Internet Assessor - German @ TELUS Digital",
+    "score": 0,
+    "why": "The Personalized Internet Assessor \u2013 German role is a content\u2011assessment position, not a software development job.",
+    "gap": "Not a development role",
+    "first_seen": "2026-12-02",
+    "suppress_until": "2026-12-16"
+  },
+  "WN::https://www.workingnomads.com/job/go/2065529/": {
+    "title": "Personalized Internet Assessor - Spanish Speaker in US @ TELUS Digital",
+    "score": 0,
+    "why": "The Personalized Internet Assessor \u2013 Spanish Speaker role is similarly a content\u2011assessment position, unrelated to UI engineering.",
+    "gap": "Not a development role",
+    "first_seen": "2026-12-02",
+    "suppress_until": "2026-12-16"
   }
 }
