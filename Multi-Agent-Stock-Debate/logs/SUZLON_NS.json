@@ -1714,7 +1714,11 @@
       "direction_correct": false,
       "error_pct": 1.62
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 35.66,
+      "direction_correct": false,
+      "error_pct": -2.3
+    }
   },
   {
     "date": "2026-11-27",
@@ -1784,6 +1788,31 @@
       "Risk": "Portfolio constraints limit position size; shorting would expose to unlimited downside risk; current volatility is modest, so a 5% target may be overly aggressive."
     },
     "corrections_made": "Adjusted recommendation to HOLD based on high debt, valuation stretch, and limited technical reversal evidence; removed over\u2011optimistic short proposal that violated portfolio constraints.",
+    "verified_next_day": {
+      "actual_price": 35.66,
+      "direction_correct": true,
+      "error_pct": -0.11
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-03",
+    "price_at_prediction": 35.66,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 35.7,
+    "predicted_next_week_price": 35.8,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "While Suzlon shows solid margins and revenue growth, the debt-to-equity ratio of 6.55 is alarmingly high for an industrial firm, raising liquidity concerns. The forward P/E of 17.5 is modest but the price-to-book of 4.72 remains high relative to peers, suggesting valuation may be stretched if earnings do not accelerate.",
+      "Technical": "The stock is trading below both its 20\u2011day (\u20b937.18) and 50\u2011day (\u20b938.28) SMAs, with an RSI of 25.38 indicating deep oversold conditions but also a lack of buying momentum. MACD is negative and slightly below its signal line, pointing to potential further downside. Recent 3\u2011month return of -24.96% and low volatility (2.11%) reinforce a weak technical outlook.",
+      "Sentiment": "Positive news on order wins and blade\u2011plant development is encouraging, but the magnitude (\u2248852\u202fMW) is only a small fraction of the 20\u2011GW pipeline, limiting the upside impact. Analyst headlines suggest a re\u2011valuation but are not conclusive.",
+      "Bull": "The order backlog could boost revenue, and a potential shift in valuation metrics (forward P/E vs trailing) could justify a modest upside to the 20\u2011day SMA. However, this is speculative given the current technical weakness.",
+      "Bear": "High leverage, persistent bearish technicals, and a steep recent decline support a cautious stance. The risk of further downside is non\u2011negligible.",
+      "Risk": "The high debt load combined with weak technical indicators and a low track\u2011record accuracy (58% next\u2011day, 50% next\u2011week) increases the probability of a short\u2011term decline. A conservative approach is warranted."
+    },
+    "corrections_made": "Adjusted bullish target to 20\u2011day SMA (\u20b937.20) instead of higher levels; removed unrealistic 5% portfolio allocation claim; clarified that 852\u202fMW represents ~4% of pipeline, not 4% of 20\u2011GW; corrected statement that 1\u202fGW blade plant will directly lift P/B ratio; noted that forward P/E vs trailing P/E does not guarantee re\u2011rating; emphasized high debt-to-equity as a risk factor.",
     "verified_next_day": null,
     "verified_next_week": null
   }

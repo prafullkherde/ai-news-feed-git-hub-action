@@ -1776,7 +1776,11 @@
       "direction_correct": true,
       "error_pct": 2.32
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 1430.3,
+      "direction_correct": true,
+      "error_pct": -3.36
+    }
   },
   {
     "date": "2026-11-27",
@@ -1846,6 +1850,31 @@
       "Risk": "Portfolio exposure is currently 0%; adding a position would use up 5% limit with little upside, increasing risk without clear justification."
     },
     "corrections_made": "Overstated bullish technicals and valuation discount; adjusted predictions to reflect weak momentum and high valuation.",
+    "verified_next_day": {
+      "actual_price": 1430.3,
+      "direction_correct": false,
+      "error_pct": 0.73
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-03",
+    "price_at_prediction": 1430.3,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 1425.0,
+    "predicted_next_week_price": 1450.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "High valuation (PE 59) and low growth relative to peers; modest profit margin but high debt\u2011to\u2011equity is low; overall fundamentals do not justify a bullish stance.",
+      "Technical": "Price above short\u2011term SMAs but MACD below signal and RSI below 50 indicate weak momentum; 3\u2011month return only 1.98% and volatility low, suggesting limited upside.",
+      "Sentiment": "Mixed headlines; regulatory penalty introduces downside risk; earnings news positive but not enough to offset concerns.",
+      "Bull": "Overstated upside potential; forward PE discount not sufficient to justify 5% target; risk\u2011reward not attractive.",
+      "Bear": "Valuation premium and weak technicals support caution; regulatory risk adds downside.",
+      "Risk": "Portfolio constraint limits position to 5%; past accuracy low, so conservative approach recommended."
+    },
+    "corrections_made": "Adjusted target to 5% upside from 5% to 5%? (kept same) Clarified that 2% position was infeasible; set position to 0% due to HOLD recommendation.",
     "verified_next_day": null,
     "verified_next_week": null
   }

@@ -1700,7 +1700,11 @@
       "direction_correct": false,
       "error_pct": 5.07
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 298.72,
+      "direction_correct": false,
+      "error_pct": 3.01
+    }
   },
   {
     "date": "2026-11-27",
@@ -1770,6 +1774,31 @@
       "Risk": "Portfolio constraints prohibit large position; past prediction accuracy is low (53% next\u2011day, 42% next\u2011week), so conservative stance advised."
     },
     "corrections_made": "Revised recommendation to HOLD based on portfolio limits and low historical accuracy; adjusted price targets to reflect modest downward bias; removed over\u2011ambitious short trade proposal.",
+    "verified_next_day": {
+      "actual_price": 298.72,
+      "direction_correct": true,
+      "error_pct": -0.09
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-03",
+    "price_at_prediction": 298.72,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 298.5,
+    "predicted_next_week_price": 295.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "Trailing P/E of 30.22 is high but no other fundamental data; cannot justify a bullish stance.",
+      "Technical": "Price below both 20\u2011day and 50\u2011day SMAs, negative MACD, sub\u201150 RSI, and a 10% 3\u2011month decline indicate bearish momentum.",
+      "Sentiment": "No recent headlines; sentiment neutral.",
+      "Bull": "Positive MACD crossover is weak and does not overcome the downtrend.",
+      "Bear": "Price under key moving averages and declining trend support a bearish view.",
+      "Risk": "Limited upside potential and recent volatility suggest risk outweighs reward."
+    },
+    "corrections_made": "Overrode the Executor\u2019s bullish trade proposal and the risk assessment that incorrectly claimed a 2% stop\u2011loss would be adequate; corrected the technical interpretation of MACD as a weak signal and reaffirmed the bearish bias based on SMAs and 3\u2011month decline.",
     "verified_next_day": null,
     "verified_next_week": null
   }

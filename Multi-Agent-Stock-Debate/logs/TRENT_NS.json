@@ -1797,7 +1797,11 @@
       "direction_correct": false,
       "error_pct": -1.42
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 3445.0,
+      "direction_correct": false,
+      "error_pct": 4.39
+    }
   },
   {
     "date": "2026-11-27",
@@ -1867,6 +1871,31 @@
       "Risk": "Portfolio constraint prohibits any significant position; risk of overexposure is high."
     },
     "corrections_made": "Fixed the erroneous trade size claim (1,000 shares would cost 3.45M INR, far above the 5% cap); clarified that the trade proposal is infeasible under the portfolio rules.",
+    "verified_next_day": {
+      "actual_price": 3445.0,
+      "direction_correct": false,
+      "error_pct": -0.86
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-03",
+    "price_at_prediction": 3445.0,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 3450.0,
+    "predicted_next_week_price": 3500.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "High valuation multiples (P/E 96.9, P/B 23.6) and modest margins (8.6%) suggest limited upside; earnings growth is solid but may not justify current price.",
+      "Technical": "Price well above 20\u2011 and 50\u2011day SMAs, but RSI 73.3 indicates overbought conditions; MACD positive but spread narrow; potential short\u2011term pullback likely.",
+      "Sentiment": "No recent news; sentiment neutral.",
+      "Bull": "Forward P/E lower than trailing, indicating expected earnings acceleration; strong 3\u2011month return and low volatility.",
+      "Bear": "High valuation, overbought RSI, modest profit margin; risk of correction.",
+      "Risk": "Portfolio constraint limits position to 5%; current price high relative to SMAs; potential for short\u2011term dip."
+    },
+    "corrections_made": "Replaced the executor\u2019s buy recommendation with a HOLD due to overbought RSI, high valuation multiples, and portfolio position limits; adjusted next\u2011day and next\u2011week price targets to reflect a modest upside scenario.",
     "verified_next_day": null,
     "verified_next_week": null
   }
