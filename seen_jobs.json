@@ -5114,34 +5114,34 @@
   "WN::https://www.workingnomads.com/job/go/2033949/": {
     "title": "Quality Assurance Rater - Spanish speakers in Spain @ TELUS Digital",
     "score": 0,
-    "why": "Quality Assurance Rater is a QA role, not a front\u2011end development position.",
-    "gap": "None",
-    "first_seen": "2026-11-19",
-    "suppress_until": "2026-12-03"
+    "why": "Quality Assurance Rater (Spanish) is a QA evaluation role, unrelated to UI engineering.",
+    "gap": "Pure QA, no frontend work",
+    "first_seen": "2026-12-04",
+    "suppress_until": "2026-12-18"
   },
   "WN::https://www.workingnomads.com/job/go/2033922/": {
     "title": "Quality Assurance Rater - German speakers in Germany @ TELUS Digital",
     "score": 0,
-    "why": "Quality Assurance Rater is a QA role, not a front\u2011end development position.",
-    "gap": "None",
-    "first_seen": "2026-11-19",
-    "suppress_until": "2026-12-03"
+    "why": "Quality Assurance Rater (German) is a QA position, not a frontend development role.",
+    "gap": "Pure QA, no frontend work",
+    "first_seen": "2026-12-04",
+    "suppress_until": "2026-12-18"
   },
   "WN::https://www.workingnomads.com/job/go/2033903/": {
     "title": "Quality Assurance Rater - French speakers in France @ TELUS Digital",
     "score": 0,
-    "why": "Quality Assurance Rater is a QA role, not a front\u2011end development position.",
-    "gap": "None",
-    "first_seen": "2026-11-19",
-    "suppress_until": "2026-12-03"
+    "why": "Quality Assurance Rater (French) focuses on content rating, not on Angular/TS UI development.",
+    "gap": "Pure QA, no frontend work",
+    "first_seen": "2026-12-04",
+    "suppress_until": "2026-12-18"
   },
   "WN::https://www.workingnomads.com/job/go/2032572/": {
     "title": "Senior Data Engineer @ Lemon.io",
     "score": 0,
-    "why": "Senior Data Engineer is a data\u2011engineering role with no UI responsibilities.",
-    "gap": "None",
-    "first_seen": "2026-11-19",
-    "suppress_until": "2026-12-03"
+    "why": "Senior Data Engineer is a data\u2011engineering role with no frontend or Angular/TypeScript responsibilities.",
+    "gap": "No frontend/UI focus",
+    "first_seen": "2026-12-04",
+    "suppress_until": "2026-12-18"
   },
   "WWR::https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-product-management-growth": {
     "title": "ZoomInfo Technologies LLC: Principal Product Management, Growth",
@@ -5454,5 +5454,53 @@
     "gap": "Not a development role",
     "first_seen": "2026-12-02",
     "suppress_until": "2026-12-16"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/wevote-newsletter-team-co-lead": {
+    "title": "WeVote: Newsletter Team Co-Lead",
+    "score": 0,
+    "why": "The Newsletter Team Co-Lead role is focused on editorial and coordination, not on Angular/TypeScript UI development.",
+    "gap": "No frontend/UI focus",
+    "first_seen": "2026-12-04",
+    "suppress_until": "2026-12-18"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/wevote-financial-controller-1": {
+    "title": "WeVote: Financial Controller 1",
+    "score": 0,
+    "why": "Financial Controller is a finance/accounting position with no relevance to frontend engineering.",
+    "gap": "Not a technical UI role",
+    "first_seen": "2026-12-04",
+    "suppress_until": "2026-12-18"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/rhondos-inc-director-solutions-engineering": {
+    "title": "RHONDOS Inc: Director, Solutions Engineering",
+    "score": 0,
+    "why": "Director, Solutions Engineering is a broad leadership role without an explicit Angular or TypeScript requirement.",
+    "gap": "No Angular/TS requirement",
+    "first_seen": "2026-12-04",
+    "suppress_until": "2026-12-18"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/crazy-maple-studio-ai-assisted-story-writer-1099-contract": {
+    "title": "Crazy Maple Studio: AI-Assisted Story Writer (1099 Contract)",
+    "score": 0,
+    "why": "AI\u2011Assisted Story Writer is a content\u2011creation contract, not a software development position.",
+    "gap": "Not a UI/frontend position",
+    "first_seen": "2026-12-04",
+    "suppress_until": "2026-12-18"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/v4c-ai-databricks-qa-engineer": {
+    "title": "V4C.ai: Databricks QA Engineer",
+    "score": 0,
+    "why": "Databricks QA Engineer is a quality\u2011assurance role focused on testing, not on UI development.",
+    "gap": "Pure QA, no frontend work",
+    "first_seen": "2026-12-04",
+    "suppress_until": "2026-12-18"
+  },
+  "WN::https://www.workingnomads.com/job/go/2068767/": {
+    "title": "Senior Blockchain Developer @ Lemon.io",
+    "score": 0,
+    "why": "Senior Blockchain Developer is a backend\u2011centric role with no mention of Angular or TypeScript.",
+    "gap": "No frontend/Angular requirement",
+    "first_seen": "2026-12-04",
+    "suppress_until": "2026-12-18"
   }
 }
