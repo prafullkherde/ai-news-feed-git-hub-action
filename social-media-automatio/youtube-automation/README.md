@@ -86,7 +86,7 @@ image hosting step or its Meta token setup.
 ## Suggested files when implementation is approved
 
 ```text
-youtube-automation/
+social-media-automatio/youtube-automation/
   README.md                 # this plan and current status
   SETUP.md                  # Google Cloud and GitHub configuration
   requirements.txt          # pinned/controlled Python dependencies
