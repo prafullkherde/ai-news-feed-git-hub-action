@@ -29,7 +29,7 @@ jobs:
       - name: Build and push
         uses: docker/build-push-action@v6
         with:
-          context: social-media-automatio/ltx2-video-gpu/docker
+          context: social-media-automation/ltx2-video-gpu/docker
           push: true
           tags: |
             ghcr.io/${{ github.repository_owner }}/ltx2-video:latest

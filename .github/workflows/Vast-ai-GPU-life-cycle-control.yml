@@ -24,8 +24,8 @@ permissions:
   contents: write
 
 env:
-  PROJECT_DIR: social-media-automatio/ltx2-video-gpu
-  LOG_FILE: social-media-automatio/ltx2-video-gpu/price-log.csv
+  PROJECT_DIR: social-media-automation/ltx2-video-gpu
+  LOG_FILE: social-media-automation/ltx2-video-gpu/price-log.csv
   # Readymade image — verify the current tag at hub.docker.com/r/robatvastai/wan2gp/tags
   # before relying on this; the exact tag drifts frequently (near-daily updates).
   WAN2GP_IMAGE: robatvastai/wan2gp:5582327-2026-07-11-cuda-12.9-amd64

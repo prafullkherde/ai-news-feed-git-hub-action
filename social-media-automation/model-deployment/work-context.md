@@ -1,7 +1,7 @@
 # LTX-2 Video Pipeline — Project Context
 
 Repo: `github.com/prafullkherde/ai-news-feed-git-hub-action`
-Project folder: `social-media-automatio/ltx2-video-gpu` (note: "automatio" — existing typo in the repo, kept as-is since renaming would break paths everywhere)
+Project folder: `social-media-automation/ltx2-video-gpu`
 
 ## 1. Intent
 
@@ -26,12 +26,12 @@ Self-hosted AI video generation (not paid APIs like Kling/Veo — ~7-9x cheaper 
 | `Vast-ai-GPU-life-cycle-control.yml` | `.github/workflows/` | **Daily** driver: create → deploy → health_check → generate → stop/start/destroy. Options reordered + described in sequence. ⚠️ **Not yet updated** with volume/machine_id pinning — still has pre-volume syntax, will likely fail as-is. |
 | `Ltx2 setup volume v2.yml` | `.github/workflows/` | One-time/occasional: finds or creates the `ltx2_weights` volume, rents a temp instance on that machine, downloads weights once, destroys the temp instance. Idempotent — reuses existing volume, never recreates. |
 | `LTX2-Build-Push-Image.yml` | `.github/workflows/` | **Optional fallback only** — builds a custom image from `docker/Dockerfile` and pushes to GHCR. Not currently used; the readymade image covers this. |
-| `preflight.sh` | `social-media-automatio/ltx2-video-gpu/scripts/` | Bandwidth probe (fails fast if host <100 Mbps) + GPU/VRAM/disk checks. Headless-safe. |
+| `preflight.sh` | `social-media-automation/ltx2-video-gpu/scripts/` | Bandwidth probe (fails fast if host <100 Mbps) + GPU/VRAM/disk checks. Headless-safe. |
 | `bootstrap.sh` | same | Checks `/data` (the mounted volume) for existing weights, skips download if present; downloads via `python3 -m huggingface_hub...` if missing (not the `huggingface-cli` binary — see §5). |
 | `start.sh` | same | Idempotent launch guard (`pgrep` check before starting wgp.py). |
 | `find_gpu_volume_match.py` | same | Real committed Python file — finds the cheapest GPU offer whose machine also offers volume storage, GPU-first. Replaces three separate embedded-YAML-Python failures (see §5). |
-| `Dockerfile` | `social-media-automatio/ltx2-video-gpu/docker/` | **Optional fallback only** — not used unless the readymade image is ever found missing something. |
-| `price-log.csv` | `social-media-automatio/ltx2-video-gpu/` | Appended by `create` each run: timestamp, offer, GPU, price. |
+| `Dockerfile` | `social-media-automation/ltx2-video-gpu/docker/` | **Optional fallback only** — not used unless the readymade image is ever found missing something. |
+| `price-log.csv` | `social-media-automation/ltx2-video-gpu/` | Appended by `create` each run: timestamp, offer, GPU, price. |
 
 **Secrets (repo Settings → Secrets → Actions):** `LTX2_GPU_VAST_API_KEY`, `LTX2_GPU_SSH_PRIVATE_KEY`, `LTX2_GPU_HF_TOKEN` (HF read-token from the account that accepted the LTX-2 license).
 
@@ -48,7 +48,7 @@ Self-hosted AI video generation (not paid APIs like Kling/Veo — ~7-9x cheaper 
 
 | # | Bug | Root cause | Fix |
 |---|---|---|---|
-| 1 | `scp` path not found | `PROJECT_DIR` missing `social-media-automatio/` prefix | Added `env.PROJECT_DIR` |
+| 1 | `scp` path not found | `PROJECT_DIR` missing `social-media-automation/` prefix | Added `env.PROJECT_DIR` |
 | 2 | `bootstrap.sh` not found | Filename case mismatch (`Bootstrap.sh` vs `bootstrap.sh`) | Renamed file to lowercase |
 | 3 | `curl: Empty reply` on health check | Connecting via vast.ai's **proxy** SSH (`ssh_host`/`ssh_port`), not **direct** (`public_ipaddr` + `ports["22/tcp"]`) — proxy is slow/unreliable for large transfers | Switched extraction to direct fields |
 | 4 | "Invalid workflow file" — **three separate times** | Multi-line Python embedded in YAML `run:` blocks breaks YAML indentation rules (quoted strings AND heredocs both fail this way) | Moved all multi-line Python to a real committed `.py` file, called as one line |
