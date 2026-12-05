@@ -1,31 +1,71 @@
-# YouTube Automation — Plan
+# YouTube Automation
 
-**Status: planning only.** This folder documents a proposed YouTube pipeline.
-It does not contain an active uploader or GitHub Actions workflow yet.
+This folder owns YouTube-specific code and documentation. The first
+implementation is a manual GitHub Actions smoke test for uploading one image
+to a YouTube Community post. It is separate from Instagram and does not
+generate video.
 
 ## What exists today
 
 The repository is a set of independent GitHub Actions and Python automations.
-The Instagram carousel pipeline is the closest pattern to reuse:
+The Instagram carousel pipeline is a separate platform flow:
 
 ```text
 scheduled/manual workflow → Python entry point → generate/render content
                          → publish through platform API → commit small state
 ```
 
-It currently generates quote carousels, commits the PNGs so Meta can fetch
-public URLs, posts one carousel per run, and tracks results in
-`social-media-automatio/state/queue.json`. The separate LTX-2 GPU work under
-`social-media-automatio/ltx2-video-gpu/` is an experiment with unresolved
-end-to-end setup; it is not a production-ready video-generation service.
+Instagram-specific generation, Meta credentials, public image hosting, and
+queue state are not shared with YouTube. Keep YouTube code in this folder.
+
+The separate LTX-2 GPU work under `social-media-automatio/ltx2-video-gpu/`
+is an experiment with unresolved end-to-end setup; it is not a
+production-ready video-generation service and is not required for this image
+test.
 
 YouTube is different in one useful way: `videos.insert` uploads the media file
 directly, so the YouTube uploader does not need to publish the video file at a
 public raw-content URL or commit large video files to this repository.
 
-## Recommended first release
+## Reusable YouTube pieces
 
-Start with a **manual, one-video-at-a-time uploader** for a finished video file.
+`common.py` owns shared OAuth token refresh, YouTube API error handling, and
+the endpoint constants used by this test:
+
+| Constant | Used for |
+|---|---|
+| `TOKEN_URL` | Exchange a stored OAuth refresh token for an access token |
+| `IMAGE_UPLOAD_URL` | Upload an image for a Community post |
+| `POST_INSERT_URL` | Create the Community post using the image upload token |
+| `YOUTUBE_API_BASE_URL` | Base for future YouTube Data API endpoints |
+
+Future YouTube features should reuse `common.py` and the credentials produced
+by [`authorize.py`](authorize.py), rather than duplicating OAuth refresh logic
+or adding credentials to the Instagram workflow. A future video uploader can
+reuse the OAuth client and refresh-token pattern, but needs its own `videos.insert`
+upload implementation.
+
+See [`SETUP.md`](SETUP.md) for one-time Google OAuth and GitHub secret setup,
+and [`IMAGE_POST_TEST.md`](IMAGE_POST_TEST.md) for the image-test run steps.
+
+## Current image-post smoke test
+
+The workflow is `.github/workflows/youtube-image-post-test.yml`. It accepts a
+channel ID, image path, and optional caption. By default, it uploads the image
+only; creating a public Community post requires explicitly selecting the
+publish option.
+
+YouTube documents Community image posts using
+[`posts.imageUpload`](https://developers.google.com/youtube/data/reference/rest/v3/posts/imageUpload)
+followed by [`posts.insert`](https://developers.google.com/youtube/data/reference/rest/v3/posts/insert).
+These methods are currently available only to approved pilot projects, with
+broader public access planned for 2027. Enabling YouTube Data API v3 alone does
+not guarantee access; see the test guide for setup and error interpretation.
+
+## Later phase: video upload (not implemented)
+
+After the image access experiment, a separate video feature could start with a
+**manual, one-video-at-a-time uploader** for a finished video file.
 Use YouTube's resumable upload API, record the returned video ID, and initially
 upload as **private or unlisted**. Do not enable a cron schedule or automatic
 public publishing until authentication, metadata, video processing, and state
@@ -36,7 +76,7 @@ uploads are reliable, a later phase can connect an approved video renderer.
 Shorts and long-form can both use the same upload API, but the content,
 rendering, metadata, and review requirements differ.
 
-## Proposed flow
+### Proposed video flow
 
 ```text
 manual GitHub Actions dispatch
@@ -54,7 +94,7 @@ GitHub Actions workflow, a small JSON queue/state file, manual dispatch for
 testing, and a commit of state after the run. Do **not** copy Instagram's public
 image hosting step or its Meta token setup.
 
-## Required parts
+### Video feature requirements
 
 1. **Google Cloud setup:** a project with YouTube Data API v3 enabled and a
    Google OAuth 2.0 Desktop client authorized by the owner of the target
@@ -83,25 +123,22 @@ image hosting step or its Meta token setup.
    token renewal, failed/interrupted uploads, state commits, and recovery after
    a successful upload whose workflow later fails.
 
-## Suggested files when implementation is approved
+## Folder responsibilities
 
 ```text
 social-media-automatio/youtube-automation/
-  README.md                 # this plan and current status
-  SETUP.md                  # Google Cloud and GitHub configuration
-  requirements.txt          # pinned/controlled Python dependencies
-  upload_video.py           # authenticate, validate, and upload
-  queue_manager.py          # load/save queue and upload state
-  state/queue.json          # small metadata/state only; no video binaries
-  tests/                    # offline tests for validation and state behavior
-.github/workflows/
-  youtube-upload.yml        # manual workflow first; schedule only later
+  README.md                 # scope, shared YouTube code, and future video notes
+  SETUP.md                  # one-time Google OAuth and GitHub secret setup
+  IMAGE_POST_TEST.md        # image smoke-test instructions and limitations
+  authorize.py              # local one-time OAuth consent helper
+  common.py                 # shared OAuth refresh and API error handling
+  test_image_post.py        # image upload and optional post creation
+  requirements.txt          # YouTube component dependencies
 ```
 
-Do not store rendered videos, OAuth files, refresh tokens, or client secrets in
-Git. Prefer generating the video in the workflow or using an approved private
-artifact/object-storage input; GitHub Actions dispatch does not provide a
-general-purpose local file upload field.
+The workflow file lives in the repository-level `.github/workflows/` folder,
+as required by GitHub Actions. Do not store OAuth files, refresh tokens, or
+client secrets in Git.
 
 ## Decisions needed before video-generation work
 
