@@ -1,0 +1,49 @@
+name: Test YouTube image post
+
+on:
+  workflow_dispatch:
+    inputs:
+      channel_id:
+        description: YouTube channel ID that will own the post
+        required: true
+        type: string
+      image_path:
+        description: Repository-relative path to a PNG, JPEG, GIF, or WebP image (max 16 MB)
+        required: true
+        default: social-media-automation/carousel-images/t1/slide_1.png
+        type: string
+      caption:
+        description: Optional post text
+        required: false
+        type: string
+      publish_post:
+        description: Actually publish a public Community image post (otherwise only test image upload)
+        required: true
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  test-image-post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependency
+        run: python -m pip install requests
+      - name: Upload image and optionally publish a Community post
+        working-directory: social-media-automation
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_CHANNEL_ID: ${{ inputs.channel_id }}
+          YOUTUBE_IMAGE_PATH: ${{ inputs.image_path }}
+          YOUTUBE_POST_CAPTION: ${{ inputs.caption }}
+          YOUTUBE_PUBLISH_POST: ${{ inputs.publish_post }}
+        run: python test_youtube_image_post.py

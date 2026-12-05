@@ -59,11 +59,23 @@ experiment that makes requests to external image services and stores results
 as a short-lived workflow artifact. It is not a unit-test suite and is not
 part of scheduled carousel generation.
 
+### YouTube Community image-post smoke test
+
+`.github/workflows/test-youtube-image-post.yml` manually checks access to
+YouTube's Community image-post API using one repository image. It is separate
+from Instagram and the LTX-2 GPU experiment. The API is currently restricted
+to approved pilot projects; see
+[`youtube-image-post-test.md`](youtube-image-post-test.md) for setup and
+failure interpretation. The default run uploads an image without publishing;
+publishing requires explicitly enabling the workflow input.
+
 ## LTX-2 GPU experiments
 
-The `ltx2-video-gpu/` directory contains Vast.ai lifecycle and weight-volume
-workflows, bootstrap scripts, a container build fallback, and cost logs. These
-are manually dispatched and separate from Instagram publishing. See
-`ltx2-video-gpu/model-deployment/` and the workflow input descriptions before
-creating paid resources. Two setup-volume workflows currently coexist; check
-their contents before choosing one.
+The `ltx2-video-gpu/` directory is an experiment with Vast.ai lifecycle and
+weight-volume workflows, bootstrap scripts, a container build fallback, and
+cost logs. Its end-to-end setup is unresolved; it is **not a production-ready
+video-generation service** and is not needed for the YouTube image-post test.
+These workflows are manually dispatched and separate from Instagram
+publishing. See `ltx2-video-gpu/model-deployment/` and the workflow input
+descriptions before creating paid resources. Two setup-volume workflows
+currently coexist; check their contents before choosing one.
