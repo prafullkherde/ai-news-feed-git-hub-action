@@ -5178,10 +5178,10 @@
   "WN::https://www.workingnomads.com/job/go/2034803/": {
     "title": "Content Reviewer - United States @ TELUS Digital",
     "score": 0,
-    "why": "Content Reviewer is a non\u2011technical, non\u2011development role with no relevance to UI or Angular expertise.",
-    "gap": "Not a development position",
-    "first_seen": "2026-11-20",
-    "suppress_until": "2026-12-04"
+    "why": "Content Reviewer is a moderation/content\u2011quality role, unrelated to UI or frontend engineering.",
+    "gap": "None",
+    "first_seen": "2026-12-05",
+    "suppress_until": "2026-12-19"
   },
   "RemoteOK::1137835": {
     "title": "Technical Lead Norm Compliance @ Norm",
@@ -5502,5 +5502,165 @@
     "gap": "No frontend/Angular requirement",
     "first_seen": "2026-12-04",
     "suppress_until": "2026-12-18"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/think-academy-us-1-on-1-elementary-math-tutor-remote-in-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "Think Academy US: 1 on 1 Elementary Math Tutor (Remote in US)",
+    "score": 0,
+    "why": "The role is a 1\u2011on\u20111 elementary math tutor, unrelated to UI or frontend development.",
+    "gap": "None",
+    "first_seen": "2026-12-05",
+    "suppress_until": "2026-12-19"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/wevote-managing-editor-volunteer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "WeVote: Managing Editor (Volunteer)",
+    "score": 0,
+    "why": "Managing Editor is a content/ editorial position, not a UI or software engineering role.",
+    "gap": "None",
+    "first_seen": "2026-12-05",
+    "suppress_until": "2026-12-19"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/wevote-newsletter-team-co-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "WeVote: Newsletter Team Co-Lead",
+    "score": 0,
+    "why": "Newsletter Team Co\u2011Lead focuses on content creation and distribution, not frontend development.",
+    "gap": "None",
+    "first_seen": "2026-12-05",
+    "suppress_until": "2026-12-19"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/wevote-financial-controller-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "WeVote: Financial Controller 1",
+    "score": 0,
+    "why": "Financial Controller is a finance/accounting role, outside the UI/frontend domain.",
+    "gap": "None",
+    "first_seen": "2026-12-05",
+    "suppress_until": "2026-12-19"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/rhondos-inc-director-solutions-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "RHONDOS Inc: Director, Solutions Engineering",
+    "score": 0,
+    "why": "Director, Solutions Engineering is a broad engineering leadership role with no explicit UI or Angular/TypeScript focus.",
+    "gap": "None",
+    "first_seen": "2026-12-05",
+    "suppress_until": "2026-12-19"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/crazy-maple-studio-ai-assisted-story-writer-1099-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "Crazy Maple Studio: AI-Assisted Story Writer (1099 Contract)",
+    "score": 0,
+    "why": "AI\u2011Assisted Story Writer is a creative writing contract, not a UI development position.",
+    "gap": "None",
+    "first_seen": "2026-12-05",
+    "suppress_until": "2026-12-19"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/v4c-ai-databricks-qa-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "V4C.ai: Databricks QA Engineer",
+    "score": 0,
+    "why": "Databricks QA Engineer is a quality\u2011assurance role focused on data pipelines, not UI work.",
+    "gap": "None",
+    "first_seen": "2026-12-05",
+    "suppress_until": "2026-12-19"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/boulevard-staff-software-engineer-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "Boulevard: Staff Software Engineer, Ecosystem",
+    "score": 65,
+    "why": "Staff Software Engineer, Ecosystem is a generic engineering role that could involve frontend work but does not explicitly require Angular/TypeScript.",
+    "gap": "No explicit Angular/TypeScript requirement (capped at 75).",
+    "first_seen": "2026-12-05",
+    "suppress_until": "2026-12-19"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "Sezzle: Data Engineer II, Credit Reporting",
+    "score": 0,
+    "why": "Data Engineer II is a data\u2011engineering position, unrelated to UI or frontend development.",
+    "gap": "None",
+    "first_seen": "2026-12-05",
+    "suppress_until": "2026-12-19"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "Sezzle: Senior Data Engineer, Credit Reporting",
+    "score": 0,
+    "why": "Senior Data Engineer is a data\u2011focused engineering role, not a UI/frontend position.",
+    "gap": "None",
+    "first_seen": "2026-12-05",
+    "suppress_until": "2026-12-19"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/university-of-the-people-adjunct-instructor-multiple-disciplines?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "University of the People: Adjunct Instructor - Multiple Disciplines",
+    "score": 0,
+    "why": "Adjunct Instructor is an academic teaching role, not a UI development job.",
+    "gap": "None",
+    "first_seen": "2026-12-05",
+    "suppress_until": "2026-12-19"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/changing-lives-productions-llc-assistant-editor?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "Changing Lives Productions LLC: Assistant Editor",
+    "score": 0,
+    "why": "Assistant Editor is a media editing role, not related to UI or frontend engineering.",
+    "gap": "None",
+    "first_seen": "2026-12-05",
+    "suppress_until": "2026-12-19"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/proarch-data-platform-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "ProArch: Data Platform Architect",
+    "score": 0,
+    "why": "Data Platform Architect is a backend/data\u2011architecture role, not a UI/frontend position.",
+    "gap": "None",
+    "first_seen": "2026-12-05",
+    "suppress_until": "2026-12-19"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/proarch-business-system-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "ProArch: Business System Analyst",
+    "score": 0,
+    "why": "Business System Analyst is an analysis role without a specific UI or Angular/TypeScript focus.",
+    "gap": "None",
+    "first_seen": "2026-12-05",
+    "suppress_until": "2026-12-19"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": {
+    "title": "Lemon.io: Senior Magento Developer",
+    "score": 0,
+    "why": "Senior Magento Developer works primarily with PHP/E\u2011commerce platform, not an Angular/TypeScript UI architect role.",
+    "gap": "None",
+    "first_seen": "2026-12-05",
+    "suppress_until": "2026-12-19"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "Toptal: CAD scripting Expert",
+    "score": 0,
+    "why": "CAD scripting expert is a specialized engineering role unrelated to UI or frontend development.",
+    "gap": "None",
+    "first_seen": "2026-12-05",
+    "suppress_until": "2026-12-19"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/exa-support-engineer-paygo?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "Exa: Support Engineer, PAYGO",
+    "score": 0,
+    "why": "Support Engineer, PAYGO is a technical support position, not a UI/frontend engineering role.",
+    "gap": "None",
+    "first_seen": "2026-12-05",
+    "suppress_until": "2026-12-19"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/oneimaging-cloud-systems-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "OneImaging: Cloud Systems Administrator",
+    "score": 0,
+    "why": "Cloud Systems Administrator is an infrastructure/ops role, not a UI or frontend position.",
+    "gap": "None",
+    "first_seen": "2026-12-05",
+    "suppress_until": "2026-12-19"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/opentrain-ai-full-stack-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "OpenTrain AI: Full-Stack Engineer",
+    "score": 70,
+    "why": "Full\u2011Stack Engineer is a generic development role that may involve UI work but does not explicitly require Angular/TypeScript.",
+    "gap": "No explicit Angular/TypeScript requirement (capped at 75).",
+    "first_seen": "2026-12-05",
+    "suppress_until": "2026-12-19"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/karat-software-engineer-interviewer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "Karat: Software Engineer Interviewer",
+    "score": 0,
+    "why": "Software Engineer Interviewer is a hiring\u2011assessment role, not a UI development position.",
+    "gap": "None",
+    "first_seen": "2026-12-05",
+    "suppress_until": "2026-12-19"
   }
 }
