@@ -1193,11 +1193,11 @@
   },
   "RemoteOK::1135269": {
     "title": "Front End Developer @ Acro Commerce",
-    "score": 70,
-    "why": "The position is a Front End Developer role but does not explicitly require Angular or TypeScript, so the candidate\u2019s expertise is relevant but not a perfect match.",
-    "gap": "Lack of explicit Angular/TypeScript requirement",
-    "first_seen": "2026-11-21",
-    "suppress_until": "2026-12-05"
+    "score": 72,
+    "why": "The candidate\u2019s 17+\u202fyears of Angular/TypeScript experience align with a Front End Developer role, but the posting does not explicitly require Angular.",
+    "gap": "Explicit Angular/TypeScript requirement not stated",
+    "first_seen": "2026-12-06",
+    "suppress_until": "2026-12-20"
   },
   "WN::https://www.workingnomads.com/job/go/1746261/": {
     "title": "Account Manager, Creative Operations @ Storm Ideas",
@@ -5186,10 +5186,10 @@
   "RemoteOK::1137835": {
     "title": "Technical Lead Norm Compliance @ Norm",
     "score": 0,
-    "why": "The role is a Technical Lead for compliance and does not specify any frontend or Angular/TypeScript responsibilities.",
-    "gap": "No UI/Angular focus",
-    "first_seen": "2026-11-21",
-    "suppress_until": "2026-12-05"
+    "why": "The role is a Technical Lead for compliance and does not specify frontend work or Angular/TypeScript.",
+    "gap": "None",
+    "first_seen": "2026-12-06",
+    "suppress_until": "2026-12-20"
   },
   "WWR::https://weworkremotely.com/remote-jobs/custom-mechanical-solutions-quality-and-reliability-engineer": {
     "title": "Custom Mechanical Solutions: Quality and Reliability Engineer",
@@ -5662,5 +5662,45 @@
     "gap": "None",
     "first_seen": "2026-12-05",
     "suppress_until": "2026-12-19"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-golang?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "Careerflow.ai: Code Reviewer - Golang",
+    "score": 0,
+    "why": "This is a Golang code\u2011review position focused on backend development, not a frontend role.",
+    "gap": "None",
+    "first_seen": "2026-12-06",
+    "suppress_until": "2026-12-20"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/wevote-director-of-content-strategy?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "WeVote: Director of Content Strategy",
+    "score": 0,
+    "why": "The position is a Director of Content Strategy, unrelated to UI development or Angular/TypeScript.",
+    "gap": "None",
+    "first_seen": "2026-12-06",
+    "suppress_until": "2026-12-20"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "Sanctuary Computer: Head of Technology",
+    "score": 0,
+    "why": "Head of Technology is a broad leadership role with no clear frontend or Angular focus.",
+    "gap": "None",
+    "first_seen": "2026-12-06",
+    "suppress_until": "2026-12-20"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/movement-labs-senior-data-engineers?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "Movement Labs: Senior Data Engineers",
+    "score": 0,
+    "why": "Senior Data Engineer roles are data\u2011centric/backend and do not involve frontend UI work.",
+    "gap": "None",
+    "first_seen": "2026-12-06",
+    "suppress_until": "2026-12-20"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "Life360: Senior Software Engineer, Verticals (AI Native)",
+    "score": 0,
+    "why": "The Senior Software Engineer (AI Native) role centers on AI/verticals engineering, not on Angular or frontend development.",
+    "gap": "None",
+    "first_seen": "2026-12-06",
+    "suppress_until": "2026-12-20"
   }
 }
