@@ -140,7 +140,7 @@ The following was checked against the workflow, helper, API client, setup docs, 
 - **No durable result state:** the returned post ID is printed only. A workflow failure after publication leaves no built-in record to prevent a duplicate.
 - **No retry or recovery policy:** add request-specific retry rules and reconciliation before any automated repetition; blind retries of post creation are unsafe.
 - **No video pipeline:** decide format, rendering, metadata, privacy review, and state handling separately before implementing `videos.insert`.
-- **Branch/path consistency:** this branch's module and workflow use the misspelled directory. If moving or merging to `main`, update every workflow path, default image input, docs command, and code-relative path expectation as one change.
+- **Branch integration:** the YouTube module and workflow are still topic-branch changes. When the work is accepted, merge this branch into `main`; the module paths and workflow defaults now match `main`'s corrected directory.
 
 ## 6. Failure diagnosis
 
