@@ -89,7 +89,7 @@ In the repository, open **Settings → Secrets and variables → Actions → New
 |---|---|
 | `YOUTUBE_OAUTH_CREDENTIALS` | The complete contents of `youtube-oauth.json`, including its JSON braces and the three fields above |
 
-Use an environment secret with required reviewers if production protections are configured. Do not put this JSON in a workflow input, repository variable, checked-in file, or workflow output. At run time, `common.py` reads this secret and obtains a short-lived access token from `https://oauth2.googleapis.com/token`; the refresh token itself is not an access token and is not sent to YouTube API endpoints as a bearer token.
+The workflow currently has no `environment:` declaration, so use a repository secret as shown. If you choose an environment secret, add the matching `environment:` to the job and configure its protection rules before relying on it. Do not put this JSON in a workflow input, repository variable, checked-in file, or workflow output. At run time, `common.py` reads this secret and obtains a short-lived access token from `https://oauth2.googleapis.com/token`; the refresh token itself is not an access token and is not sent to YouTube API endpoints as a bearer token.
 
 If Google returns `invalid_grant`, the token has expired or been revoked, or the OAuth client has changed, authorize again locally and replace the Actions secret. Changing the consent-screen status does not revive an already expired token.
 
@@ -165,7 +165,7 @@ API errors are surfaced by `common.ensure_api_success()` and the script exits wi
 - [`authorize.py`](authorize.py) — local consent and credential-file creation.
 - [`common.py`](common.py) — OAuth refresh and API error handling.
 - [`test_image_post.py`](test_image_post.py) — image validation and API sequence.
-- [Workflow](../../../.github/workflows/youtube-image-post-test.yml) — actual dispatch inputs and runtime configuration.
+- [Workflow](../../.github/workflows/youtube-image-post-test.yml) — actual dispatch inputs and runtime configuration.
 
 ### Official external references
 
