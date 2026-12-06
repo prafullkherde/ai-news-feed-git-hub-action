@@ -33,7 +33,7 @@ def upload_to_repo(local_paths, thought_id):
     """
     import subprocess
     repo_root = os.environ.get("GITHUB_WORKSPACE", ".")
-    repo_root = os.path.join(repo_root, "social-media-automatio")  # matches working-directory in yml
+    repo_root = os.path.join(repo_root, "social-media-automation")  # matches working-directory in yml
     dest_dir = os.path.join(repo_root, "carousel-images", thought_id)
     os.makedirs(dest_dir, exist_ok=True)
 

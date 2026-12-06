@@ -34,8 +34,8 @@ credential JSON needed by the workflow. From the repository root, install the
 component dependencies and run:
 
 ```bash
-python -m pip install -r social-media-automatio/youtube-automation/requirements.txt
-python social-media-automatio/youtube-automation/authorize.py \
+python -m pip install -r social-media-automation/youtube-automation/requirements.txt
+python social-media-automation/youtube-automation/authorize.py \
   --client-secrets /path/to/client_secret.json \
   --output /secure/path/youtube-oauth.json
 ```
@@ -69,7 +69,7 @@ Instagram credentials and Meta API code are not involved.
 
 1. Open **Actions → Test YouTube image post → Run workflow**.
 2. Enter the channel ID. The default repository image is
-   `social-media-automatio/carousel-images/t1/slide_1.png`.
+   `social-media-automation/carousel-images/t1/slide_1.png`.
 3. Leave the publish option unchecked for the first run. This checks OAuth and
    image-upload access without creating a public post.
 4. If upload succeeds and you want to test the complete flow, run again with

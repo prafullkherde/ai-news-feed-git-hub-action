@@ -26,7 +26,7 @@ jobs:
       - name: Install deps
         run: pip install groq requests Pillow
       - name: Run pipeline
-        working-directory: social-media-automatio
+        working-directory: social-media-automation
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
@@ -38,6 +38,6 @@ jobs:
         run: |
           git config user.name "carousel-bot"
           git config user.email "bot@noreply.local"
-          git add social-media-automatio/state/queue.json
+          git add social-media-automation/state/queue.json
           git diff --cached --quiet || git commit -m "chore: update queue state"
           git push

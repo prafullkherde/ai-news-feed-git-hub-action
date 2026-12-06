@@ -2,7 +2,7 @@
 
 This document explains what the YouTube code does today, why each part exists, how to set it up, and what is still only a proposal. It is the operational guide for the current **manual Community image-post smoke test**; it is not a guide to an implemented video publisher.
 
-> **Branch/path note:** this file is on the `youtube-automation-plan` branch. In that branch the parent directory is currently spelled `social-media-automatio` (one `n` missing). The workflow inputs and scripts use that same path. The current `main` branch has `social-media-automation/` and does not contain this YouTube module or its workflow. Do not copy the commands below to `main` unchanged; first decide whether to merge/rename the module and update its workflow paths together.
+> **Branch note:** this file is on the `youtube-automation-plan` topic branch. The branch has been synced with `main`, which uses the corrected `social-media-automation/` directory name. The YouTube module and workflow remain topic-branch changes and are not yet on `main`.
 
 ## 1. Use case and boundaries
 
@@ -71,8 +71,8 @@ The authorization helper requests `youtube.force-ssl` for Community-post operati
 On a trusted machine with the repository checked out, install the component requirements and run the helper from the repository root:
 
 ```bash
-python -m pip install -r social-media-automatio/youtube-automation/requirements.txt
-python social-media-automatio/youtube-automation/authorize.py \
+python -m pip install -r social-media-automation/youtube-automation/requirements.txt
+python social-media-automation/youtube-automation/authorize.py \
   --client-secrets /path/to/client_secret.json \
   --output /secure/path/youtube-oauth.json
 ```
@@ -95,7 +95,7 @@ If Google returns `invalid_grant`, the token has expired or been revoked, or the
 
 ## 4. Manual run: exact sequence
 
-1. **Choose an input image.** Commit an image inside this repository and note its repository-relative path (not an absolute machine path). The script accepts PNG, JPEG, GIF, or WebP and rejects files larger than 16 MiB. The default on this branch is `social-media-automatio/carousel-images/t1/slide_1.png`; check that the file exists on the selected branch before dispatching.
+1. **Choose an input image.** Commit an image inside this repository and note its repository-relative path (not an absolute machine path). The script accepts PNG, JPEG, GIF, or WebP and rejects files larger than 16 MiB. The default on this branch is `social-media-automation/carousel-images/t1/slide_1.png`; check that the file exists on the selected branch before dispatching.
 2. **Get the channel ID.** Use the channel's ID (not its display name or `@handle`); find it in YouTube Studio's channel settings/advanced settings or the channel's official details. Confirm the OAuth-authorized Google account can publish to that same channel. The workflow does not discover or verify the channel ID for you.
 3. **Open Actions → Test YouTube image post → Run workflow.** This workflow is manual-only (`workflow_dispatch`). It does not run on a cron schedule.
 4. **Fill the inputs.** Set `channel_id`; set `image_path` if not using the default; optionally enter `caption`; leave `publish_post` unchecked for the first run.

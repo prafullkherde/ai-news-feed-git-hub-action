@@ -47,8 +47,8 @@ folder's helper on a trusted local machine, not a GitHub-hosted runner. From
 the repository root, install the component dependencies and authorize:
 
 ```text
-python -m pip install -r social-media-automatio/youtube-automation/requirements.txt
-python social-media-automatio/youtube-automation/authorize.py \
+python -m pip install -r social-media-automation/youtube-automation/requirements.txt
+python social-media-automation/youtube-automation/authorize.py \
   --client-secrets /path/to/client_secret.json \
   --output /secure/path/youtube-oauth.json
 ```

@@ -10,9 +10,9 @@ This repository is a collection of independent automations, not a single GitHub 
 | Job Radar | Find and score remote UI/architecture jobs; suppress duplicates between runs | Daily, 01:30 UTC; manual run | [`seen_jobs.json`](seen_jobs.json), email |
 | Repo Trend Tracker | Discover fast-growing GitHub projects, classify their lifecycle, and report evidence | Monday and Thursday, 03:00 UTC; manual run | `repo-trend-tracker/data/`, dashboard data, email |
 | Stock Debate | Debate and review a small configured ticker list, then verify prior price targets | Weekdays, 13:00 UTC; manual run | `Multi-Agent-Stock-Debate/logs/`, email |
-| Daily Carousel Pipeline | Generate carousel text, render slides, and publish one queued carousel per run to Instagram | Daily, 07:30 UTC; manual run | `social-media-automatio/state/queue.json`, `social-media-automatio/carousel-images/` |
-| LTX-2 GPU workflows | Manually manage a Vast.ai GPU instance, persistent weights volume, and optional container image | Manual dispatch only | `social-media-automatio/ltx2-video-gpu/price-log.csv` |
-| YouTube Automation (planned) | Proposed YouTube video upload pipeline; setup and implementation plan only | Not enabled | [`social-media-automatio/youtube-automation/`](social-media-automatio/youtube-automation/README.md) |
+| Daily Carousel Pipeline | Generate carousel text, render slides, and publish one queued carousel per run to Instagram | Daily, 07:30 UTC; manual run | `social-media-automation/state/queue.json`, `social-media-automation/carousel-images/` |
+| LTX-2 GPU workflows | Manually manage a Vast.ai GPU instance, persistent weights volume, and optional container image | Manual dispatch only | `social-media-automation/ltx2-video-gpu/price-log.csv` |
+| YouTube image-post test | Manually upload one image and optionally publish a Community post | Manual dispatch only | No persistent output; see [`social-media-automation/youtube-automation/`](social-media-automation/youtube-automation/README.md) |
 | Test Image Generation APIs | Manually compare external image-generation APIs | Manual dispatch only | Workflow artifact |
 
 Cron times are UTC. The schedule and current implementation can change; see the workflow files for the source of truth. The carousel queue is configured for four posts per day, but only one scheduled trigger is enabled and each run publishes one item, so it currently posts at most once per scheduled day. Facebook publishing is present as a helper but disabled in the active pipeline.
@@ -41,7 +41,7 @@ The workflows are independent. There is no shared application server or central 
 | [`job_radar.py`](job_radar.py) | Job discovery, scoring, and cross-run deduplication |
 | [`Multi-Agent-Stock-Debate/`](Multi-Agent-Stock-Debate/Readme.MD) | Scheduled stock analysis and Streamlit on-demand interface |
 | [`repo-trend-tracker/`](repo-trend-tracker/README.md) | GitHub repository discovery, lifecycle tracking, and dashboard |
-| [`social-media-automatio/`](social-media-automatio/Carousel-pipeline.md) | Instagram carousel publishing, LTX-2 GPU scripts, and [planned YouTube automation](social-media-automatio/youtube-automation/README.md) |
+| [`social-media-automation/`](social-media-automation/Carousel-pipeline.md) | Instagram carousel publishing, LTX-2 GPU scripts, and [YouTube image-post test](social-media-automation/youtube-automation/README.md) |
 | [`.github/workflows/`](.github/workflows/) | Schedules, manual operations, and stock-analysis unit tests |
 | [`reusable-prompt/`](reusable-prompt/find-ai-solvable-problems-prompt.md) | Reusable prompt |
 | [`PROJECT_REVIEW.md`](PROJECT_REVIEW.md) | Recorded architecture, coverage, CI sample, and prioritized gaps |

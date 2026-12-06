@@ -10,7 +10,7 @@ on:
       image_path:
         description: Repository-relative PNG, JPEG, GIF, or WebP image (max 16 MB)
         required: true
-        default: social-media-automatio/carousel-images/t1/slide_1.png
+        default: social-media-automation/carousel-images/t1/slide_1.png
         type: string
       caption:
         description: Optional post text
@@ -35,9 +35,9 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-          cache-dependency-path: social-media-automatio/youtube-automation/requirements.txt
+          cache-dependency-path: social-media-automation/youtube-automation/requirements.txt
       - name: Install YouTube automation dependencies
-        run: python -m pip install -r social-media-automatio/youtube-automation/requirements.txt
+        run: python -m pip install -r social-media-automation/youtube-automation/requirements.txt
       - name: Upload image and optionally publish a Community post
         env:
           YOUTUBE_OAUTH_CREDENTIALS: ${{ secrets.YOUTUBE_OAUTH_CREDENTIALS }}
@@ -45,4 +45,4 @@ jobs:
           YOUTUBE_IMAGE_PATH: ${{ inputs.image_path }}
           YOUTUBE_POST_CAPTION: ${{ inputs.caption }}
           YOUTUBE_PUBLISH_POST: ${{ inputs.publish_post }}
-        run: python social-media-automatio/youtube-automation/test_image_post.py
+        run: python social-media-automation/youtube-automation/test_image_post.py

@@ -18,7 +18,7 @@ scheduled/manual workflow → Python entry point → generate/render content
 Instagram-specific generation, Meta credentials, public image hosting, and
 queue state are not shared with YouTube. Keep YouTube code in this folder.
 
-The separate LTX-2 GPU work under `social-media-automatio/ltx2-video-gpu/`
+The separate LTX-2 GPU work under `social-media-automation/ltx2-video-gpu/`
 is an experiment with unresolved end-to-end setup; it is not a
 production-ready video-generation service and is not required for this image
 test.
@@ -126,7 +126,7 @@ image hosting step or its Meta token setup.
 ## Folder responsibilities
 
 ```text
-social-media-automatio/youtube-automation/
+social-media-automation/youtube-automation/
   README.md                 # scope, shared YouTube code, and future video notes
   SETUP.md                  # one-time Google OAuth and GitHub secret setup
   IMAGE_POST_TEST.md        # image smoke-test instructions and limitations

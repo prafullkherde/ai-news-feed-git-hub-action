@@ -19,7 +19,7 @@ permissions:
   contents: read
 
 env:
-  PROJECT_DIR: social-media-automatio/ltx2-video-gpu
+  PROJECT_DIR: social-media-automation/ltx2-video-gpu
 
 jobs:
   setup:

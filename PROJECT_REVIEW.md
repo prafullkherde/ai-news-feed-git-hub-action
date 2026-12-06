@@ -37,7 +37,7 @@ The local regression tests pass. Initial Stock Debate Tests runs for the pushed 
 
 ## Coverage
 
-Before this change, there was no committed unit-test suite or coverage measurement. `social-media-automatio/test_image_apis.py` is a manual live-service comparison, not deterministic testing of application behavior. This change adds four isolated Stock Debate regression tests and a workflow that runs them on relevant pushes and pull requests. The rest of the repository still has no unit, end-to-end, or coverage-reporting suite; no repository-wide coverage percentage is known.
+Before this change, there was no committed unit-test suite or coverage measurement. `social-media-automation/test_image_apis.py` is a manual live-service comparison, not deterministic testing of application behavior. This change adds four isolated Stock Debate regression tests and a workflow that runs them on relevant pushes and pull requests. The rest of the repository still has no unit, end-to-end, or coverage-reporting suite; no repository-wide coverage percentage is known.
 
 ## Review findings and gaps
 

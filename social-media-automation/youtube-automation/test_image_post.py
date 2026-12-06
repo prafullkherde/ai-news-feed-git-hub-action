@@ -90,7 +90,7 @@ def main():
 
     image_path = os.environ.get(
         "YOUTUBE_IMAGE_PATH",
-        "social-media-automatio/carousel-images/t1/slide_1.png",
+        "social-media-automation/carousel-images/t1/slide_1.png",
     )
     caption = os.environ.get("YOUTUBE_POST_CAPTION", "").strip()
     publish_post = os.environ.get("YOUTUBE_PUBLISH_POST", "false").lower() == "true"
