@@ -9,7 +9,7 @@
   "HKUDS/Vibe-Trading": "Popularizing",
   "blader/humanizer": "Popularizing",
   "block/buzz": "Popularizing",
-  "KKKKhazix/human-writing": "Popularizing",
+  "KKKKhazix/human-writing": "Breakout",
   "kubernetes/kubernetes": "Popularizing",
   "pathwaycom/arc-task-gen": "Popularizing",
   "plannotator/effective-html": "Popularizing",
@@ -34,9 +34,9 @@
   "langchain-ai/langchain": "Popularizing",
   "firecrawl/anydoc": "Popularizing",
   "google-antigravity/antigravity-sdk-python": "Popularizing",
-  "dataelement/dsh-desktop": "Popularizing",
+  "dataelement/dsh-desktop": "Breakout",
   "spring-projects/spring-boot": "Breakout",
   "denoland/deno": "Breakout",
   "IBM/mcp-context-forge": "Breakout",
-  "angular/angular": "Breakout"
+  "angular/angular": "Popularizing"
 }
