@@ -5862,5 +5862,29 @@
     "gap": "",
     "first_seen": "2026-12-07",
     "suppress_until": "2026-12-21"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/lightbox-animation-render-wrangler?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "Lightbox Animation: Render Wrangler",
+    "score": 0,
+    "why": "The role is a Render Wrangler focused on animation/rendering, with no mention of Angular or TypeScript.",
+    "gap": "No Angular/TypeScript requirement",
+    "first_seen": "2026-12-08",
+    "suppress_until": "2026-12-22"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": {
+    "title": "Elvoro: AI Creative Engineer (Social Media)",
+    "score": 0,
+    "why": "The position is an AI Creative Engineer for social media, unrelated to UI development with Angular/TypeScript.",
+    "gap": "No Angular/TypeScript requirement",
+    "first_seen": "2026-12-08",
+    "suppress_until": "2026-12-22"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-c-c-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "Careerflow.ai: Code Reviewer - C++/C# (LATAM)",
+    "score": 0,
+    "why": "This is a Code Reviewer role for C++/C#, a backend\u2011centric position that does not involve Angular or TypeScript.",
+    "gap": "No Angular/TypeScript requirement",
+    "first_seen": "2026-12-08",
+    "suppress_until": "2026-12-22"
   }
 }
