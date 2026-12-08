@@ -1729,7 +1729,11 @@
       "direction_correct": false,
       "error_pct": 2.59
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 297.99,
+      "direction_correct": true,
+      "error_pct": 1.01
+    }
   },
   {
     "date": "2026-12-01",
@@ -1799,7 +1803,11 @@
       "Risk": "Limited upside potential and recent volatility suggest risk outweighs reward."
     },
     "corrections_made": "Overrode the Executor\u2019s bullish trade proposal and the risk assessment that incorrectly claimed a 2% stop\u2011loss would be adequate; corrected the technical interpretation of MACD as a weak signal and reaffirmed the bearish bias based on SMAs and 3\u2011month decline.",
-    "verified_next_day": null,
+    "verified_next_day": {
+      "actual_price": 297.99,
+      "direction_correct": true,
+      "error_pct": -0.17
+    },
     "verified_next_week": null
   },
   {
@@ -1820,6 +1828,27 @@
       "Risk": "With low volatility and a modest decline, downside risk is limited but upside potential is also constrained. A hold avoids unnecessary exposure given the mixed signals."
     },
     "corrections_made": "Adjusted recommendation from BUY/SELL to HOLD based on bearish technicals and high trailing P/E; removed unsupported bullish claims about 3\u2011month decline creating large upside; set realistic price predictions and acknowledged lack of fundamental data.",
+    "verified_next_day": null,
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-08",
+    "price_at_prediction": 297.99,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 298.5,
+    "predicted_next_week_price": 295,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "Trailing P/E of ~30 is the only available valuation metric; lack of earnings growth, debt, or liquidity data limits fundamental assessment. No evidence of over- or under-valuation beyond this single figure.",
+      "Technical": "Price below both 20\u2011day and 50\u2011day SMAs, RSI below 50, MACD negative but above signal; overall bearish bias with modest volatility. No clear bullish crossover or support breakout.",
+      "Sentiment": "No recent news; sentiment inferred solely from technicals, reinforcing a neutral to slightly bearish view.",
+      "Bull": "Price close to 20\u2011day SMA could support a rebound, but negative 3\u2011month trend and weak momentum reduce confidence in a short\u2011term upside.",
+      "Bear": "Price below both SMAs and declining 3\u2011month trend support a cautious bearish stance, but lack of a strong catalyst and moderate volatility suggest limited downside potential.",
+      "Risk": "Position size would be negligible (\u22483 shares) and well within limits; however, given the low track\u2011record accuracy (55% next\u2011day, 42% next\u2011week) and absence of clear catalysts, the risk of a reversal is significant. A HOLD preserves capital while monitoring for clearer signals."
+    },
+    "corrections_made": "Adjusted position size calculation (1% of \u20b9100,000 equals \u20b91,000, not \u20b9100,000); clarified that 1% of portfolio is \u22483 shares at \u20b9298, not 335 shares. Updated recommendation to HOLD based on low predictive accuracy and weak technical signals.",
     "verified_next_day": null,
     "verified_next_week": null
   }

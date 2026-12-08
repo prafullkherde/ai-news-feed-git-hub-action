@@ -1743,7 +1743,11 @@
       "direction_correct": false,
       "error_pct": 2.09
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 35.2,
+      "direction_correct": true,
+      "error_pct": -1.4
+    }
   },
   {
     "date": "2026-12-01",
@@ -1813,7 +1817,11 @@
       "Risk": "The high debt load combined with weak technical indicators and a low track\u2011record accuracy (58% next\u2011day, 50% next\u2011week) increases the probability of a short\u2011term decline. A conservative approach is warranted."
     },
     "corrections_made": "Adjusted bullish target to 20\u2011day SMA (\u20b937.20) instead of higher levels; removed unrealistic 5% portfolio allocation claim; clarified that 852\u202fMW represents ~4% of pipeline, not 4% of 20\u2011GW; corrected statement that 1\u202fGW blade plant will directly lift P/B ratio; noted that forward P/E vs trailing P/E does not guarantee re\u2011rating; emphasized high debt-to-equity as a risk factor.",
-    "verified_next_day": null,
+    "verified_next_day": {
+      "actual_price": 35.2,
+      "direction_correct": false,
+      "error_pct": -1.4
+    },
     "verified_next_week": null
   },
   {
@@ -1834,6 +1842,31 @@
       "Risk": "Portfolio constraint limits position size; high uncertainty due to missing fundamentals."
     },
     "corrections_made": "none",
+    "verified_next_day": {
+      "actual_price": 34.85,
+      "direction_correct": true,
+      "error_pct": -1.83
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-08",
+    "price_at_prediction": 34.85,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 34.7,
+    "predicted_next_week_price": 34.2,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "Revenue growth of 26% is impressive but the debt\u2011to\u2011equity of 6.55 is high; forward P/E of 17.1 is not a strong discount given the high book value multiple. Dividend yield is zero, limiting shareholder returns.",
+      "Technical": "Stock is below both 20\u2011 and 50\u2011day SMAs, indicating a bearish trend; RSI at 28.06 is oversold but the MACD is negative and below signal, suggesting momentum remains weak. Volatility is low (2.1%) so large swings are unlikely.",
+      "Sentiment": "Order announcements are positive but they represent only a few projects; the 1\u202fGW blade plant is a long\u2011term investment and may not translate into immediate earnings. No negative news, but sentiment alone is insufficient.",
+      "Bull": "Bull case overstates the impact of new orders and assumes quick revenue conversion; the high leverage and modest volatility reduce upside potential.",
+      "Bear": "Bear case correctly notes the steep 3\u2011month decline and high debt, but it ignores the potential for a short\u2011term rebound from oversold RSI. The bearish trend may persist but not necessarily continue to a new low.",
+      "Risk": "Position size would exceed the 5% portfolio limit; stop\u2011loss at 34.30 would still leave a 1.5% loss on a 5% allocation, which is too high for a conservative portfolio."
+    },
+    "corrections_made": "Overstated bullish impact of new orders; ignored high leverage risk; ignored low volatility limiting upside; corrected position size feasibility; adjusted price targets to reflect modest upside.",
     "verified_next_day": null,
     "verified_next_week": null
   }

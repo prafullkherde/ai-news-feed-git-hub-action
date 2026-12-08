@@ -1826,7 +1826,11 @@
       "direction_correct": true,
       "error_pct": 0.58
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 3354.3,
+      "direction_correct": true,
+      "error_pct": -2.21
+    }
   },
   {
     "date": "2026-12-01",
@@ -1896,7 +1900,11 @@
       "Risk": "Portfolio constraint limits position to 5%; current price high relative to SMAs; potential for short\u2011term dip."
     },
     "corrections_made": "Replaced the executor\u2019s buy recommendation with a HOLD due to overbought RSI, high valuation multiples, and portfolio position limits; adjusted next\u2011day and next\u2011week price targets to reflect a modest upside scenario.",
-    "verified_next_day": null,
+    "verified_next_day": {
+      "actual_price": 3354.3,
+      "direction_correct": false,
+      "error_pct": -2.77
+    },
     "verified_next_week": null
   },
   {
@@ -1917,6 +1925,31 @@
       "Risk": "Limited downside risk due to low volatility but potential for short\u2011term reversal; position size constraints allow small exposure if desired."
     },
     "corrections_made": "None",
+    "verified_next_day": {
+      "actual_price": 3321.1,
+      "direction_correct": false,
+      "error_pct": -3.74
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-08",
+    "price_at_prediction": 3321.1,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 3325.0,
+    "predicted_next_week_price": 3400.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "High valuation (P/E 93, P/B 22.8) and modest profit margins (8.6%) suggest limited upside potential; debt-to-equity is low but does not offset high multiples.",
+      "Technical": "Price is above both 20\u2011day and 50\u2011day SMAs, but RSI (59) and MACD gap (0.3) are weak; no clear breakout signals; volatility is low, implying limited short\u2011term movement.",
+      "Sentiment": "No recent news; sentiment neutral.",
+      "Bull": "Short\u2011term trend is upward and 3\u2011month return is strong, but valuation concerns temper enthusiasm.",
+      "Bear": "High multiples and narrow MACD gap indicate potential over\u2011valuation; risk of reversal exists.",
+      "Risk": "Portfolio constraints and valuation risk make a new position unwarranted at this time."
+    },
+    "corrections_made": "Adjusted bullish assessment to reflect weak MACD divergence and high valuation; removed unrealistic exposure claim; set position to 0% due to portfolio limit.",
     "verified_next_day": null,
     "verified_next_week": null
   }

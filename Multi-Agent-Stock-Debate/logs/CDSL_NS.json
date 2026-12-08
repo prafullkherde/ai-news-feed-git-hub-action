@@ -1805,7 +1805,11 @@
       "direction_correct": false,
       "error_pct": 3.72
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 1434.0,
+      "direction_correct": false,
+      "error_pct": -1.1
+    }
   },
   {
     "date": "2026-12-01",
@@ -1875,7 +1879,11 @@
       "Risk": "Portfolio constraint limits position to 5%; past accuracy low, so conservative approach recommended."
     },
     "corrections_made": "Adjusted target to 5% upside from 5% to 5%? (kept same) Clarified that 2% position was infeasible; set position to 0% due to HOLD recommendation.",
-    "verified_next_day": null,
+    "verified_next_day": {
+      "actual_price": 1434.0,
+      "direction_correct": false,
+      "error_pct": 0.63
+    },
     "verified_next_week": null
   },
   {
@@ -1896,6 +1904,31 @@
       "Risk": "Low confidence in fundamentals, mixed technicals, regulatory risk; position size would be minimal to avoid exposure."
     },
     "corrections_made": "Overstated bullish bias in executor\u2019s trade proposal; corrected to a neutral HOLD stance based on mixed signals and low fundamental confidence.",
+    "verified_next_day": {
+      "actual_price": 1416.0,
+      "direction_correct": true,
+      "error_pct": -0.84
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-08",
+    "price_at_prediction": 1416.0,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 1415.0,
+    "predicted_next_week_price": 1405.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "High valuation multiples (trailing PE 58.6, forward PE 46.9) and price\u2011to\u2011book 14.9 suggest the stock may be over\u2011priced relative to sector peers; strong profitability and low leverage are offset by limited earnings growth potential.",
+      "Technical": "Stock is below its 20\u2011day SMA and MACD is below signal, indicating short\u2011term weakness; RSI is neutral and 3\u2011month return modest; overall technicals do not support a bullish move.",
+      "Sentiment": "Mixed headlines \u2013 positive earnings coverage but regulatory penalty and price slide concerns create short\u2011term uncertainty.",
+      "Bull": "Strong margins and ROE could support upside if earnings improve, but current valuation is a barrier.",
+      "Bear": "High multiples, weak short\u2011term trend, regulatory risk and low momentum increase downside risk.",
+      "Risk": "Portfolio exposure is currently 0%; adding a position would exceed the 5% limit if not carefully sized; given the weak technicals and high valuation, the risk\u2011reward profile is unfavorable."
+    },
+    "corrections_made": "Overrode the Executor\u2019s bullish trade proposal by recognizing the high valuation and weak short\u2011term technical signals; adjusted next\u2011day and next\u2011week price predictions to reflect a modest decline rather than an upside.",
     "verified_next_day": null,
     "verified_next_week": null
   }
