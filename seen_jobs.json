@@ -5274,18 +5274,18 @@
   "WN::https://www.workingnomads.com/job/go/2043539/": {
     "title": "Looking For Online ESL Teachers - Remote- Joining Rewards of up to USD $100 @ Polly English",
     "score": 0,
-    "why": "The job is for online ESL teaching, which is unrelated to UI development or Angular/TypeScript.",
-    "gap": "No frontend/Angular requirement",
-    "first_seen": "2026-11-24",
-    "suppress_until": "2026-12-08"
+    "why": "Another online ESL teaching opportunity, completely outside the software development domain.",
+    "gap": "Not a UI/Frontend role",
+    "first_seen": "2026-12-09",
+    "suppress_until": "2026-12-23"
   },
   "WN::https://www.workingnomads.com/job/go/2043006/": {
     "title": "Case Manager (Philippines) @ Sneed & Mitchell LLP",
     "score": 0,
-    "why": "A case manager role is a non\u2011technical, non\u2011frontend position with no relevance to Angular or TypeScript.",
-    "gap": "No frontend/Angular requirement",
-    "first_seen": "2026-11-24",
-    "suppress_until": "2026-12-08"
+    "why": "The Case Manager role is a non\u2011technical, non\u2011development position with no relevance to UI architecture.",
+    "gap": "Not a UI/Frontend role",
+    "first_seen": "2026-12-09",
+    "suppress_until": "2026-12-23"
   },
   "WWR::https://weworkremotely.com/remote-jobs/epam-systems-senior-web-application-security-engineer": {
     "title": "EPAM Systems: Senior Web Application Security Engineer",
@@ -5886,5 +5886,29 @@
     "gap": "No Angular/TypeScript requirement",
     "first_seen": "2026-12-08",
     "suppress_until": "2026-12-22"
+  },
+  "WWR::https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "G-P: Software Engineer II",
+    "score": 0,
+    "why": "The Software Engineer II role is a generic full\u2011stack position with no explicit Angular or TypeScript requirement.",
+    "gap": "No Angular/TypeScript requirement",
+    "first_seen": "2026-12-09",
+    "suppress_until": "2026-12-23"
+  },
+  "WN::https://www.workingnomads.com/job/go/2083667/": {
+    "title": "Looking For Online ESL Teachers - Remote- Joining Rewards of up to USD $100 @ Polly English",
+    "score": 0,
+    "why": "This posting is for an online ESL teaching position, unrelated to UI or frontend development.",
+    "gap": "Not a UI/Frontend role",
+    "first_seen": "2026-12-09",
+    "suppress_until": "2026-12-23"
+  },
+  "WN::https://www.workingnomads.com/job/go/2082294/": {
+    "title": "Data Analyst (No Experience Required) - English and Italian @ Peroptyx",
+    "score": 0,
+    "why": "The role is a Data Analyst position, which does not involve UI architecture or Angular/TypeScript work.",
+    "gap": "Not a UI/Frontend role",
+    "first_seen": "2026-12-09",
+    "suppress_until": "2026-12-23"
   }
 }
