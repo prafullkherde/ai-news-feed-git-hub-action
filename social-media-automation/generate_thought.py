@@ -43,7 +43,7 @@ Return JSON: {{"thoughts": [{{"id": "t1", "slides": ["...", "...", "...", "...",
 
 def generate_daily_thoughts(n=4):
     resp = client.chat.completions.create(
-        model="openai/gpt-oss-120b",  # matches your existing job_radar model migration
+        model="openai/gpt-oss-120b",
         messages=[
             {"role": "system", "content": SYSTEM_PROMPT},
             {"role": "user", "content": USER_PROMPT_TEMPLATE.format(n=n)},
@@ -52,7 +52,7 @@ def generate_daily_thoughts(n=4):
         response_format={"type": "json_object"},  # forces valid JSON, prevents this exact bug
     )
     raw = resp.choices[0].message.content.strip()
-    # defensive: strip accidental fences, same failure mode you hit in job_radar
+    # Defensive: strip accidental markdown fences.
     raw = raw.replace("```json", "").replace("```", "").strip()
     try:
         return json.loads(raw)["thoughts"]

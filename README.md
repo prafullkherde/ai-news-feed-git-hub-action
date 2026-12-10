@@ -7,7 +7,6 @@ This repository is a collection of independent automations, not a single GitHub 
 | Workflow | Purpose | Schedule / entry point | Persistent output |
 |---|---|---|---|
 | Daily Digest | Filter recent technology RSS items for an email digest | Daily, 02:00 UTC; manual run | Email |
-| Job Radar | Find and score remote UI/architecture jobs; suppress duplicates between runs | Daily, 01:30 UTC; manual run | [`seen_jobs.json`](seen_jobs.json), email |
 | Repo Trend Tracker | Discover fast-growing GitHub projects, classify their lifecycle, and report evidence | Monday and Thursday, 03:00 UTC; manual run | `repo-trend-tracker/data/`, dashboard data, email |
 | Stock Debate | Debate and review a small configured ticker list, then verify prior price targets | Weekdays, 13:00 UTC; manual run | `Multi-Agent-Stock-Debate/logs/`, email |
 | Daily Carousel Pipeline | Generate carousel text, render slides, and publish one queued carousel per run to Instagram | Daily, 07:30 UTC; manual run | `social-media-automation/state/queue.json`, `social-media-automation/carousel-images/` |
@@ -37,7 +36,6 @@ The workflows are independent. There is no shared application server or central 
 | Path | Component |
 |---|---|
 | [`build-send-email.py`](build-send-email.py) | RSS-based technology digest |
-| [`job_radar.py`](job_radar.py) | Job discovery, scoring, and cross-run deduplication |
 | [`Multi-Agent-Stock-Debate/`](Multi-Agent-Stock-Debate/Readme.MD) | Scheduled stock analysis and Streamlit on-demand interface |
 | [`repo-trend-tracker/`](repo-trend-tracker/README.md) | GitHub repository discovery, lifecycle tracking, and dashboard |
 | [`social-media-automation/`](social-media-automation/Carousel-pipeline.md) | Instagram carousel publishing and LTX-2 GPU scripts |

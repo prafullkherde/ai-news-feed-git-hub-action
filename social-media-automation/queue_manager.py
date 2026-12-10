@@ -1,7 +1,7 @@
 """
 queue_manager.py
 Tracks today's thought queue + posted state, same pattern as your
-seen_jobs.json dedup logic in job_radar.py. Prevents double-posting
+Persistent queue state prevents double-posting.
 if a cron run overlaps or retries.
 """
 
