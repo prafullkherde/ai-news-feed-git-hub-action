@@ -12,14 +12,13 @@ scheduled/manual trigger → external data fetch → optional LLM analysis
 → email, dashboard data, or social post → commit small persistent state
 ```
 
-There is no shared runtime, database, or common application package. Each workflow runs independently, and Git history provides the audit trail for files such as `seen_jobs.json`, the carousel queue, ticker logs, and trend snapshots.
+There is no shared runtime, database, or common application package. Each workflow runs independently, and Git history provides the audit trail for the carousel queue, ticker logs, and trend snapshots.
 
 ## Components and current state
 
 | Component | Purpose and implementation | State / external dependencies |
 |---|---|---|
 | Daily Digest | Fetches recent technology feeds, filters items with Groq, emails the result | Resend; RSS and Groq |
-| Job Radar | Finds remote roles, scores them against a configured profile, deduplicates listings across runs | `seen_jobs.json`; job feeds, Groq, Resend |
 | Repo Trend Tracker | Discovers repositories, snapshots growth, classifies lifecycle, gathers evidence, and emails changes | CSV/JSON under `repo-trend-tracker/data/`; GitHub, OSSInsight, HN/Reddit, Groq, Resend |
 | Stock Debate | Runs Executor/Critic/BA review over configured tickers, clamps proposed position sizes, and compares matured targets with later closes; includes a Streamlit UI | Per-ticker JSON logs; Yahoo Finance, Groq, Resend |
 | Carousel | Generates text, renders slides locally, hosts images in the repository, and publishes one queued item per run to Instagram | Queue and image files; Groq, GitHub raw-content URLs, Meta |
