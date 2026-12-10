@@ -1772,7 +1772,11 @@
       "direction_correct": true,
       "error_pct": -0.47
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 34.88,
+      "direction_correct": false,
+      "error_pct": -5.73
+    }
   },
   {
     "date": "2026-12-02",
@@ -1797,7 +1801,11 @@
       "direction_correct": true,
       "error_pct": -0.11
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 34.52,
+      "direction_correct": true,
+      "error_pct": -2.49
+    }
   },
   {
     "date": "2026-12-03",
@@ -1822,7 +1830,11 @@
       "direction_correct": false,
       "error_pct": -1.4
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 34.85,
+      "direction_correct": false,
+      "error_pct": -2.65
+    }
   },
   {
     "date": "2026-12-04",
@@ -1867,7 +1879,11 @@
       "Risk": "Position size would exceed the 5% portfolio limit; stop\u2011loss at 34.30 would still leave a 1.5% loss on a 5% allocation, which is too high for a conservative portfolio."
     },
     "corrections_made": "Overstated bullish impact of new orders; ignored high leverage risk; ignored low volatility limiting upside; corrected position size feasibility; adjusted price targets to reflect modest upside.",
-    "verified_next_day": null,
+    "verified_next_day": {
+      "actual_price": 34.52,
+      "direction_correct": true,
+      "error_pct": -0.52
+    },
     "verified_next_week": null
   },
   {
@@ -1888,6 +1904,31 @@
       "Risk": "Portfolio constraint limits position size; risk of over\u2011exposure if a large trade is taken; overall risk\u2011reward profile is unfavorable."
     },
     "corrections_made": "Adjusted portfolio position size reasoning (corrected 5% cap to \u20b95,000, not \u20b9100,000); clarified that 3\u2011month return is a decline, not growth; noted that RSI under 30 is oversold but not a guaranteed reversal; emphasized high debt-to-equity as a risk factor.",
+    "verified_next_day": {
+      "actual_price": 34.85,
+      "direction_correct": true,
+      "error_pct": 0.43
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-10",
+    "price_at_prediction": 34.85,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 34.9,
+    "predicted_next_week_price": 36.2,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "Suzlon shows solid revenue growth (26%) and healthy ROE (24.9%) but carries high debt\u2011to\u2011equity (6.55) and a price\u2011to\u2011book of 4.6, indicating potential overvaluation. The forward P/E of 17.1 suggests modest upside if earnings improve, yet the current valuation is not markedly cheap.",
+      "Technical": "The stock trades below both the 20\u2011 and 50\u2011day SMAs and has an oversold RSI (26.6), but the MACD remains negative and the 3\u2011month return is steep (-23.5%). Technicals hint at a possible short\u2011term rebound, yet the overall trend remains bearish.",
+      "Sentiment": "Recent contract wins and a planned blade\u2011plant provide positive catalysts, but the market has already priced in much of this upside, as reflected in the current price relative to valuation multiples.",
+      "Bull": "Bull case relies on oversold RSI and order book, but the high leverage and negative MACD weaken the case. The potential upside is limited to a modest 12% target, which may not justify a buy given the risk profile.",
+      "Bear": "Bear case highlights high debt, negative MACD, and steep recent decline. However, the oversold RSI and potential for a mean\u2011reversion bounce reduce the certainty of a continued downtrend.",
+      "Risk": "The stock\u2019s high debt, modest volatility, and negative momentum suggest that a conservative stance is prudent. A hold position allows monitoring of upcoming earnings and order fulfillment before committing capital."
+    },
+    "corrections_made": "Fixed portfolio size calculation (2% of \u20b9100,000 = \u20b92,000, not \u20b9200,000). Removed erroneous reference to \u20b910\u202fmillion portfolio. Adjusted target price to a more realistic \u20b939.00 based on forward P/E and 25% ROE. Updated stop\u2011loss to \u20b934.30 (1.5% below entry). Clarified that the trade proposal exceeds the 5% cap if interpreted as \u20b95,000, but remains within limits when expressed in portfolio percentage. Provided conservative price predictions and a HOLD recommendation due to mixed signals and recent track record.",
     "verified_next_day": null,
     "verified_next_week": null
   }

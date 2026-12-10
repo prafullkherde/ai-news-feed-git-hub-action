@@ -1834,7 +1834,11 @@
       "direction_correct": true,
       "error_pct": -3.06
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 1406.2,
+      "direction_correct": false,
+      "error_pct": -5.62
+    }
   },
   {
     "date": "2026-12-02",
@@ -1859,7 +1863,11 @@
       "direction_correct": false,
       "error_pct": 0.73
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 1433.0,
+      "direction_correct": true,
+      "error_pct": -0.14
+    }
   },
   {
     "date": "2026-12-03",
@@ -1884,7 +1892,11 @@
       "direction_correct": false,
       "error_pct": 0.63
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 1429.5,
+      "direction_correct": false,
+      "error_pct": -1.41
+    }
   },
   {
     "date": "2026-12-04",
@@ -1929,7 +1941,11 @@
       "Risk": "Portfolio exposure is currently 0%; adding a position would exceed the 5% limit if not carefully sized; given the weak technicals and high valuation, the risk\u2011reward profile is unfavorable."
     },
     "corrections_made": "Overrode the Executor\u2019s bullish trade proposal by recognizing the high valuation and weak short\u2011term technical signals; adjusted next\u2011day and next\u2011week price predictions to reflect a modest decline rather than an upside.",
-    "verified_next_day": null,
+    "verified_next_day": {
+      "actual_price": 1433.0,
+      "direction_correct": false,
+      "error_pct": 1.27
+    },
     "verified_next_week": null
   },
   {
@@ -1950,6 +1966,31 @@
       "Risk": "Portfolio constraints allow small position; however, given the low track record accuracy (next\u2011day 53%, next\u2011week 45%) and current technical weakness, a conservative hold is prudent."
     },
     "corrections_made": "Overrode the Executor\u2019s short trade proposal and the Bull Case recommendation due to high valuation risk and weak short\u2011term technicals. Maintained a HOLD stance consistent with the track record and balanced risk assessment.",
+    "verified_next_day": {
+      "actual_price": 1433.0,
+      "direction_correct": false,
+      "error_pct": 1.31
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-10",
+    "price_at_prediction": 1429.5,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 1433.0,
+    "predicted_next_week_price": 1450.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "While CDSL shows strong profitability and low leverage, its valuation multiples (P/E 59.6, forward 47.3, P/B 15) are high for the financial services sector, suggesting limited upside. The forward P/E is still far above the industry average and may not justify the current price if earnings growth stalls. Dividend yield is low at 0.9%, so income contribution is minimal.",
+      "Technical": "The stock is slightly below its 20\u2011day SMA and the MACD is below the signal line, indicating short\u2011term weakness. However, it remains above the 50\u2011day SMA and volatility is low, implying a flat or sideways move rather than a clear breakout. The 3\u2011month return is only +1.03%, so momentum is weak.",
+      "Sentiment": "Headlines are mixed; two earnings\u2011focused positives and two negatives (regulator penalty, slide). Overall sentiment is neutral with a slight cautionary tone. No strong bullish or bearish catalysts are evident.",
+      "Bull": "Bull case relies heavily on high profitability and low debt, but ignores the stretched valuation and weak short\u2011term technical signals. The forward P/E suggests earnings growth must accelerate significantly to support the price, which is uncertain.",
+      "Bear": "Bear case highlights high valuation, weak MACD, low volatility, and regulatory risk. These are valid concerns, but the company\u2019s strong margins and low debt mitigate some risk. The bearish case may overstate the impact of the regulator penalty without evidence of material fines.",
+      "Risk": "The trade size proposed (2% of portfolio) is conservative, but given the low volatility and high valuation, the risk of a significant downside is non\u2011negligible. A stop\u2011loss at \u20b91,380 would trigger on a minor pullback, potentially cutting gains prematurely. The overall risk profile suggests a neutral stance rather than a directional bet."
+    },
+    "corrections_made": "Overstated bullish potential in the executor\u2019s analysis; ignored high valuation and weak short\u2011term technicals. Adjusted recommendation to HOLD and provided balanced risk assessment.",
     "verified_next_day": null,
     "verified_next_week": null
   }

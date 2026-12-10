@@ -1758,7 +1758,11 @@
       "direction_correct": false,
       "error_pct": -2.8
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 298.33,
+      "direction_correct": false,
+      "error_pct": -4.38
+    }
   },
   {
     "date": "2026-12-02",
@@ -1783,7 +1787,11 @@
       "direction_correct": true,
       "error_pct": -0.09
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 299.39,
+      "direction_correct": true,
+      "error_pct": 1.49
+    }
   },
   {
     "date": "2026-12-03",
@@ -1853,7 +1861,11 @@
       "Risk": "Position size would be negligible (\u22483 shares) and well within limits; however, given the low track\u2011record accuracy (55% next\u2011day, 42% next\u2011week) and absence of clear catalysts, the risk of a reversal is significant. A HOLD preserves capital while monitoring for clearer signals."
     },
     "corrections_made": "Adjusted position size calculation (1% of \u20b9100,000 equals \u20b91,000, not \u20b9100,000); clarified that 1% of portfolio is \u22483 shares at \u20b9298, not 335 shares. Updated recommendation to HOLD based on low predictive accuracy and weak technical signals.",
-    "verified_next_day": null,
+    "verified_next_day": {
+      "actual_price": 299.39,
+      "direction_correct": true,
+      "error_pct": 0.3
+    },
     "verified_next_week": null
   },
   {
@@ -1874,6 +1886,31 @@
       "Risk": "Portfolio constraints allow only 5% exposure; a short trade would need careful sizing and stop\u2011loss to avoid breaching limits."
     },
     "corrections_made": "Overstated bullish potential in Executor\u2019s bull case; clarified that MACD above signal in negative territory is weak; adjusted recommendation to HOLD due to weak track record and bearish indicators.",
+    "verified_next_day": {
+      "actual_price": 299.39,
+      "direction_correct": false,
+      "error_pct": 1.49
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-10",
+    "price_at_prediction": 299.39,
+    "recommendation": "HOLD",
+    "confidence": "Low",
+    "predicted_next_day_price": 298.0,
+    "predicted_next_week_price": 295.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "Trailing PE of 30.28 is high but no growth or profitability data; cannot justify bullish case.",
+      "Technical": "Price below both 20\u2011 and 50\u2011day SMAs, MACD below signal (not above as mis\u2011stated), RSI neutral; overall bearish bias.",
+      "Sentiment": "No news data available; sentiment unknown.",
+      "Bull": "Misinterpreted MACD crossover; no strong bullish signals.",
+      "Bear": "Price below trend lines and high PE suggest potential downside; volatility low but trend negative.",
+      "Risk": "Portfolio constraint violated by any sizeable position; past accuracy low\u2014conservative stance."
+    },
+    "corrections_made": "Corrected MACD interpretation (below signal), noted portfolio size violation, adjusted bullish case to reflect lack of positive momentum.",
     "verified_next_day": null,
     "verified_next_week": null
   }
