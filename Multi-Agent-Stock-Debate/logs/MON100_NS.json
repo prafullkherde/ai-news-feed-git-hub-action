@@ -1816,7 +1816,11 @@
       "direction_correct": true,
       "error_pct": -0.17
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 296.0,
+      "direction_correct": true,
+      "error_pct": 0.34
+    }
   },
   {
     "date": "2026-12-04",
@@ -1911,6 +1915,31 @@
       "Risk": "Portfolio constraint violated by any sizeable position; past accuracy low\u2014conservative stance."
     },
     "corrections_made": "Corrected MACD interpretation (below signal), noted portfolio size violation, adjusted bullish case to reflect lack of positive momentum.",
+    "verified_next_day": {
+      "actual_price": 296.0,
+      "direction_correct": true,
+      "error_pct": -0.67
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-11",
+    "price_at_prediction": 296.0,
+    "recommendation": "HOLD",
+    "confidence": "Low",
+    "predicted_next_day_price": 295.0,
+    "predicted_next_week_price": 292.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "Trailing PE of 29.94 is high but no other data; cannot justify a bullish case.",
+      "Technical": "Price below both 20\u2011 and 50\u2011day SMAs, RSI above 30, MACD below signal; 3\u2011month decline 12%; overall bearish trend.",
+      "Sentiment": "No recent headlines; sentiment neutral.",
+      "Bull": "No strong bullish catalysts; marginal MACD crossover is not convincing.",
+      "Bear": "Price below key averages, negative MACD, 3\u2011month decline; suggests continued weakness.",
+      "Risk": "Low volatility limits upside; potential downside exists; position size would be minimal."
+    },
+    "corrections_made": "Replaced the executor\u2019s bullish trade proposal with a HOLD recommendation based on the bearish technical picture and limited fundamental data; adjusted predictions to reflect a modest decline.",
     "verified_next_day": null,
     "verified_next_week": null
   }

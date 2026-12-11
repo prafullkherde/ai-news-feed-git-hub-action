@@ -1859,7 +1859,11 @@
       "direction_correct": true,
       "error_pct": -1.83
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 33.9,
+      "direction_correct": true,
+      "error_pct": -3.14
+    }
   },
   {
     "date": "2026-12-08",
@@ -1929,6 +1933,31 @@
       "Risk": "The stock\u2019s high debt, modest volatility, and negative momentum suggest that a conservative stance is prudent. A hold position allows monitoring of upcoming earnings and order fulfillment before committing capital."
     },
     "corrections_made": "Fixed portfolio size calculation (2% of \u20b9100,000 = \u20b92,000, not \u20b9200,000). Removed erroneous reference to \u20b910\u202fmillion portfolio. Adjusted target price to a more realistic \u20b939.00 based on forward P/E and 25% ROE. Updated stop\u2011loss to \u20b934.30 (1.5% below entry). Clarified that the trade proposal exceeds the 5% cap if interpreted as \u20b95,000, but remains within limits when expressed in portfolio percentage. Provided conservative price predictions and a HOLD recommendation due to mixed signals and recent track record.",
+    "verified_next_day": {
+      "actual_price": 33.9,
+      "direction_correct": false,
+      "error_pct": -2.87
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-11",
+    "price_at_prediction": 33.9,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 33.5,
+    "predicted_next_week_price": 34.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "Strong revenue growth and profit margins but high debt-to-equity and modest forward P/E upside; recent contract wins add upside but not enough to offset leverage risk.",
+      "Technical": "Price below 20\u2011 and 50\u2011day SMAs, deep oversold RSI, negative MACD; volatility is low but recent 3\u2011month decline suggests caution.",
+      "Sentiment": "Positive headlines on new contracts and blade plant, yet overall market sentiment remains uncertain due to high debt and lack of dividend.",
+      "Bull": "Potential rebound to 20\u2011day SMA if earnings improve and contracts convert to revenue; oversold RSI could trigger short\u2011term buying.",
+      "Bear": "Continued downside possible if earnings miss expectations or debt burden strains cash flow; negative MACD and 3\u2011month loss support caution.",
+      "Risk": "High debt-to-equity (6.55) and no dividend yield increase risk; portfolio constraints limit exposure and past prediction accuracy is low."
+    },
+    "corrections_made": "Adjusted bullish case by tempering upside expectations; removed unrealistic target of \u20b937.00; acknowledged high debt risk and low dividend; set recommendation to HOLD instead of BUY.",
     "verified_next_day": null,
     "verified_next_week": null
   }

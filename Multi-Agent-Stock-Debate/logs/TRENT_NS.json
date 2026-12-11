@@ -1942,7 +1942,11 @@
       "direction_correct": false,
       "error_pct": -3.74
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 3216.5,
+      "direction_correct": false,
+      "error_pct": -10.65
+    }
   },
   {
     "date": "2026-12-08",
@@ -2012,6 +2016,31 @@
       "Risk": "The stock\u2019s high valuation and weak short\u2011term technicals increase downside risk. The low volatility suggests limited price swings, but the overall risk profile is moderate. A conservative stance is warranted."
     },
     "corrections_made": "Revised the bullish and bearish case to reflect that the stock is overvalued but not necessarily a clear sell; adjusted technical analysis to note MACD below signal and price below SMA\u201120; corrected the trade proposal to acknowledge portfolio constraint and removed the unrealistic notional size; provided realistic price predictions based on recent trend and volatility.",
+    "verified_next_day": {
+      "actual_price": 3216.5,
+      "direction_correct": true,
+      "error_pct": -0.73
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-11",
+    "price_at_prediction": 3216.5,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 3200.0,
+    "predicted_next_week_price": 3220.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "High valuation multiples (trailing PE 90.48, forward PE 63.06, P/B 22.07) suggest overpricing; modest profit margin (8.6%) and revenue growth may not justify the premium; low dividend yield limits income appeal.",
+      "Technical": "Price below 20\u2011day SMA and MACD below signal line indicate short\u2011term bearish bias; RSI near neutral (46.9) does not offset bearish momentum; volatility is low, limiting rapid rebound potential.",
+      "Sentiment": "No recent news headlines; sentiment neutral.",
+      "Bull": "Strong revenue growth (21.9%) and ROE (27%) could support upside if earnings improve; price is above 50\u2011day SMA indicating longer\u2011term trend remains up.",
+      "Bear": "Valuation remains high despite earnings expectations; technical signals point to short\u2011term weakness; low volatility and modest upside potential.",
+      "Risk": "Portfolio constraints limit position size; high valuation increases downside risk if earnings fail to materialize; current price near support at 50\u2011day SMA could trigger stop\u2011loss if it breaks."
+    },
+    "corrections_made": "Revised technical assessment to reflect MACD below signal as bearish; corrected trade proposal sizing to align with 5% portfolio limit; removed unsupported bullish claim that price above 50\u2011day SMA guarantees rally; acknowledged lack of recent news sentiment.",
     "verified_next_day": null,
     "verified_next_week": null
   }

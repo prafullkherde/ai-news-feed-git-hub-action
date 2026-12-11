@@ -1921,7 +1921,11 @@
       "direction_correct": true,
       "error_pct": -0.84
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 1383.2,
+      "direction_correct": true,
+      "error_pct": -2.25
+    }
   },
   {
     "date": "2026-12-08",
@@ -1991,6 +1995,31 @@
       "Risk": "The trade size proposed (2% of portfolio) is conservative, but given the low volatility and high valuation, the risk of a significant downside is non\u2011negligible. A stop\u2011loss at \u20b91,380 would trigger on a minor pullback, potentially cutting gains prematurely. The overall risk profile suggests a neutral stance rather than a directional bet."
     },
     "corrections_made": "Overstated bullish potential in the executor\u2019s analysis; ignored high valuation and weak short\u2011term technicals. Adjusted recommendation to HOLD and provided balanced risk assessment.",
+    "verified_next_day": {
+      "actual_price": 1383.2,
+      "direction_correct": false,
+      "error_pct": -3.48
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-11",
+    "price_at_prediction": 1383.2,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 1380.5,
+    "predicted_next_week_price": 1375.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "High valuation (P/E 56, P/B 14.6) and modest dividend yield (0.89%) suggest limited upside; strong profitability but forward PE still high.",
+      "Technical": "Price below 20\u2011day SMA and MACD below signal indicate short\u2011term bearish bias; RSI near 42 is neutral; 3\u2011month return negative and volatility low reduce momentum.",
+      "Sentiment": "Mixed headlines with regulatory penalty and price slide; overall sentiment slightly cautious.",
+      "Bull": "Strong balance sheet and earnings growth could support a rebound if valuation compresses.",
+      "Bear": "Valuation stretched, regulatory risk, negative short\u2011term technicals could drive further decline.",
+      "Risk": "Past prediction accuracy low (50% next\u2011day, 45% next\u2011week); shorting adds leverage risk; portfolio constraints allow but risk of loss if price rebounds."
+    },
+    "corrections_made": "Overstated bullish case by implying attractive valuation; corrected to highlight high P/E and P/B; removed unsupported claim of \u2018reasonable\u2019 P/B; adjusted sentiment to neutral\u2011cautious; removed short\u2011sell proposal due to low confidence.",
     "verified_next_day": null,
     "verified_next_week": null
   }
