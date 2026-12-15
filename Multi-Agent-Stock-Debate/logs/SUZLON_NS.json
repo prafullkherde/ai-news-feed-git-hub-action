@@ -1888,7 +1888,11 @@
       "direction_correct": true,
       "error_pct": -0.52
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 33.9,
+      "direction_correct": true,
+      "error_pct": -0.88
+    }
   },
   {
     "date": "2026-12-09",
@@ -1958,7 +1962,11 @@
       "Risk": "High debt-to-equity (6.55) and no dividend yield increase risk; portfolio constraints limit exposure and past prediction accuracy is low."
     },
     "corrections_made": "Adjusted bullish case by tempering upside expectations; removed unrealistic target of \u20b937.00; acknowledged high debt risk and low dividend; set recommendation to HOLD instead of BUY.",
-    "verified_next_day": null,
+    "verified_next_day": {
+      "actual_price": 33.64,
+      "direction_correct": true,
+      "error_pct": 0.42
+    },
     "verified_next_week": null
   },
   {
@@ -1979,6 +1987,31 @@
       "Risk": "Portfolio constraints allow only 5% exposure; current position zero; no immediate trade justified."
     },
     "corrections_made": "Overrode the Executor\u2019s short trade proposal due to portfolio constraint violation and high risk; adjusted price predictions to reflect modest decline consistent with technical signals and past accuracy record.",
+    "verified_next_day": {
+      "actual_price": 33.64,
+      "direction_correct": true,
+      "error_pct": -0.47
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-15",
+    "price_at_prediction": 33.9,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 33.5,
+    "predicted_next_week_price": 34.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "Suzlon shows solid earnings and growth but high leverage (debt\u2011to\u2011equity 6.55) and no dividend; valuation is moderate but not compelling enough to override technical weakness.",
+      "Technical": "Price below both 20\u2011day and 50\u2011day SMAs, oversold RSI but negative MACD; 3\u2011month decline 23%; modest volatility suggests limited upside in short term.",
+      "Sentiment": "Recent order wins are positive but may be already priced in; no new catalysts beyond existing contracts.",
+      "Bull": "Forward P/E 16.6 is attractive but debt and lack of dividend reduce upside; oversold condition could trigger rebound but risk remains.",
+      "Bear": "Strong downside risk from high leverage, negative momentum, and 3\u2011month decline; potential for further decline if orders delay.",
+      "Risk": "Portfolio constraints limit position size; historical accuracy for this ticker is only 60% next\u2011day, 52% next\u2011week, so a conservative stance is warranted."
+    },
+    "corrections_made": "Replaced the executor\u2019s aggressive buy proposal with a HOLD recommendation, adjusted target and stop\u2011loss to reflect technical bearishness, and aligned position size with portfolio limits. Added a balanced risk assessment based on past accuracy and current fundamentals.",
     "verified_next_day": null,
     "verified_next_week": null
   }

@@ -1845,7 +1845,11 @@
       "direction_correct": true,
       "error_pct": -0.55
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 294.06,
+      "direction_correct": true,
+      "error_pct": -0.32
+    }
   },
   {
     "date": "2026-12-08",
@@ -1870,7 +1874,11 @@
       "direction_correct": true,
       "error_pct": 0.3
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 294.06,
+      "direction_correct": true,
+      "error_pct": -0.32
+    }
   },
   {
     "date": "2026-12-09",
@@ -1940,7 +1948,11 @@
       "Risk": "Low volatility limits upside; potential downside exists; position size would be minimal."
     },
     "corrections_made": "Replaced the executor\u2019s bullish trade proposal with a HOLD recommendation based on the bearish technical picture and limited fundamental data; adjusted predictions to reflect a modest decline.",
-    "verified_next_day": null,
+    "verified_next_day": {
+      "actual_price": 296.72,
+      "direction_correct": false,
+      "error_pct": 0.58
+    },
     "verified_next_week": null
   },
   {
@@ -1961,6 +1973,31 @@
       "Risk": "Shorting adds leverage risk; portfolio constraints allow but past accuracy low\u2014better to stay neutral."
     },
     "corrections_made": "none",
+    "verified_next_day": {
+      "actual_price": 296.72,
+      "direction_correct": true,
+      "error_pct": -0.26
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-15",
+    "price_at_prediction": 294.06,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 296.0,
+    "predicted_next_week_price": 290.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "Trailing PE of 29.74 is slightly above average for Indian equities but no other fundamental data is available; valuation alone is insufficient to justify a bullish stance.",
+      "Technical": "Price below both 20\u2011day and 50\u2011day SMAs, negative MACD histogram, and a 3\u2011month loss of 11.75% indicate a bearish bias; RSI at 50 is neutral but does not offset other negative signals.",
+      "Sentiment": "No recent news; sentiment inferred from technicals and valuation suggests caution rather than optimism.",
+      "Bull": "Bull case overstates the likelihood of a quick reversal; the modest gaps to SMAs are within volatility but do not guarantee a rebound.",
+      "Bear": "Bear case is supported by multiple negative indicators; however, the 1.5\u00d7 volatility stop may be too tight given the moderate volatility of 1.47%.",
+      "Risk": "Position size is minimal but the trade would expose the portfolio to a potential 5% loss if the stock continues to decline; given the low next\u2011week direction accuracy (46%) and modest track record, a HOLD is safer."
+    },
+    "corrections_made": "Overstated bullish potential by ignoring the 3\u2011month loss and negative MACD; corrected recommendation to HOLD based on weak track record and bearish technicals.",
     "verified_next_day": null,
     "verified_next_week": null
   }

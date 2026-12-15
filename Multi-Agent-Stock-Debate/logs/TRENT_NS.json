@@ -1971,7 +1971,11 @@
       "direction_correct": false,
       "error_pct": -0.9
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 3204.2,
+      "direction_correct": false,
+      "error_pct": -5.76
+    }
   },
   {
     "date": "2026-12-09",
@@ -2041,7 +2045,11 @@
       "Risk": "Portfolio constraints limit position size; high valuation increases downside risk if earnings fail to materialize; current price near support at 50\u2011day SMA could trigger stop\u2011loss if it breaks."
     },
     "corrections_made": "Revised technical assessment to reflect MACD below signal as bearish; corrected trade proposal sizing to align with 5% portfolio limit; removed unsupported bullish claim that price above 50\u2011day SMA guarantees rally; acknowledged lack of recent news sentiment.",
-    "verified_next_day": null,
+    "verified_next_day": {
+      "actual_price": 3164.0,
+      "direction_correct": true,
+      "error_pct": -1.12
+    },
     "verified_next_week": null
   },
   {
@@ -2062,6 +2070,31 @@
       "Risk": "Portfolio constraints allow only 5% exposure; previous calls have mixed accuracy (73% next\u2011day, 69% next\u2011week). Given the high valuation and modest fundamentals, a conservative stance is warranted."
     },
     "corrections_made": "Corrected position sizing (2% of \u20b9100,000 is \u20b92,000, not \u20b9650,000); removed unrealistic share count; adjusted risk limits; aligned recommendation with conservative view based on track record and valuation.",
+    "verified_next_day": {
+      "actual_price": 3164.0,
+      "direction_correct": true,
+      "error_pct": -1.75
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-15",
+    "price_at_prediction": 3204.2,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 3180.0,
+    "predicted_next_week_price": 3250.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "Premium valuation (trailing P/E 90, forward P/E 63) and high ROE suggest growth potential but also risk of correction; modest debt and strong revenue growth support stability.",
+      "Technical": "Price below 20\u2011day SMA and MACD below signal line indicate short\u2011term weakness, but RSI near 40 and 3\u2011month return 13.7% show some resilience; overall signals are mixed.",
+      "Sentiment": "No recent news; sentiment neutral.",
+      "Bull": "Long\u2011term trend above 50\u2011day SMA and solid 3\u2011month return could support a rebound.",
+      "Bear": "High valuation multiples and bearish MACD divergence raise downside risk; volatility low may mask underlying risk.",
+      "Risk": "Position would be limited to 5% of portfolio; stop\u2011loss at ~\u20b93,300 would cap losses but current market conditions suggest caution."
+    },
+    "corrections_made": "Fixed stop\u2011loss calculation (3% above entry is \u20b93,290, not \u20b93,300); corrected position size typo (2% of $100k is $2,000, not $200k); adjusted technical interpretation of RSI and MACD; overall recommendation changed from short to HOLD due to mixed signals and moderate track record.",
     "verified_next_day": null,
     "verified_next_week": null
   }

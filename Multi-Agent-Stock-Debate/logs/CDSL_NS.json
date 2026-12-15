@@ -1950,7 +1950,11 @@
       "direction_correct": false,
       "error_pct": 1.27
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 1418.0,
+      "direction_correct": false,
+      "error_pct": 0.93
+    }
   },
   {
     "date": "2026-12-08",
@@ -1975,7 +1979,11 @@
       "direction_correct": false,
       "error_pct": 1.31
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 1418.0,
+      "direction_correct": false,
+      "error_pct": 0.93
+    }
   },
   {
     "date": "2026-12-10",
@@ -2020,7 +2028,11 @@
       "Risk": "Past prediction accuracy low (50% next\u2011day, 45% next\u2011week); shorting adds leverage risk; portfolio constraints allow but risk of loss if price rebounds."
     },
     "corrections_made": "Overstated bullish case by implying attractive valuation; corrected to highlight high P/E and P/B; removed unsupported claim of \u2018reasonable\u2019 P/B; adjusted sentiment to neutral\u2011cautious; removed short\u2011sell proposal due to low confidence.",
-    "verified_next_day": null,
+    "verified_next_day": {
+      "actual_price": 1426.9,
+      "direction_correct": false,
+      "error_pct": 3.36
+    },
     "verified_next_week": null
   },
   {
@@ -2041,6 +2053,31 @@
       "Risk": "Portfolio constraints limit position size; prior track record shows low directional accuracy; conservative stance advised."
     },
     "corrections_made": "Corrected position size calculation error (5% of \u20b9100k = \u20b95k, not \u20b9500k); adjusted recommendation to HOLD due to high valuation and low directional accuracy.",
+    "verified_next_day": {
+      "actual_price": 1426.9,
+      "direction_correct": true,
+      "error_pct": -0.25
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-15",
+    "price_at_prediction": 1418.0,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 1425.0,
+    "predicted_next_week_price": 1440.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "High valuation metrics (P/E 58.7, P/B 14.9) and modest dividend yield suggest over\u2011pricing; profit margins and ROE are strong but may not justify premium.",
+      "Technical": "Price below 20\u2011day SMA and MACD below signal line indicate short\u2011term bearish bias; 50\u2011day SMA support is weak; RSI neutral.",
+      "Sentiment": "Mixed headlines: earnings positives offset by regulatory penalty and a \u201cslide\u201d article; overall sentiment cautious.",
+      "Bull": "Strong profitability and low debt could support upside if valuation normalizes.",
+      "Bear": "High valuation, weak short\u2011term momentum, regulatory risk, and limited recent upside potential.",
+      "Risk": "Portfolio constraint limits exposure; past accuracy for this ticker is low (50% next\u2011day, 43% next\u2011week)."
+    },
+    "corrections_made": "Adjusted trade size to comply with 5% portfolio limit; corrected MACD interpretation to bearish; omitted unrealistic target based on forward\u2011PE; clarified that 20\u2011day SMA is above current price, not below.",
     "verified_next_day": null,
     "verified_next_week": null
   }
