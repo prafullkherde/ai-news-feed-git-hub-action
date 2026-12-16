@@ -1917,7 +1917,11 @@
       "direction_correct": true,
       "error_pct": 0.43
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 34.15,
+      "direction_correct": true,
+      "error_pct": 0.44
+    }
   },
   {
     "date": "2026-12-10",
@@ -2012,6 +2016,31 @@
       "Risk": "Portfolio constraints limit position size; historical accuracy for this ticker is only 60% next\u2011day, 52% next\u2011week, so a conservative stance is warranted."
     },
     "corrections_made": "Replaced the executor\u2019s aggressive buy proposal with a HOLD recommendation, adjusted target and stop\u2011loss to reflect technical bearishness, and aligned position size with portfolio limits. Added a balanced risk assessment based on past accuracy and current fundamentals.",
+    "verified_next_day": {
+      "actual_price": 34.15,
+      "direction_correct": false,
+      "error_pct": 1.94
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-16",
+    "price_at_prediction": 34.15,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 33.8,
+    "predicted_next_week_price": 34.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "While revenue growth and profit margins are healthy, the high debt\u2011to\u2011equity (6.55) and lack of dividend yield raise concerns; forward PE is only modestly lower than trailing PE, suggesting limited earnings upside.",
+      "Technical": "Price is below both 20\u2011 and 50\u2011day SMAs and RSI is deeply oversold, but the recent 3\u2011month decline of 22.6% and modest volatility (2.02%) indicate a weak trend; no clear bullish reversal signal.",
+      "Sentiment": "Positive headlines about new orders and blade plant are encouraging, yet they are offset by the company's high leverage and lack of income distribution; sentiment alone is insufficient for a decisive buy.",
+      "Bull": "Over\u2011optimistic assumption that oversold RSI guarantees a rebound; ignores recent sustained downtrend and high debt risk.",
+      "Bear": "Under\u2011emphasizes potential upside from new contracts; over\u2011stresses leverage without considering industry context; the 10% target may be unrealistic given current trend.",
+      "Risk": "High leverage, zero dividend, and recent sharp decline increase downside risk; portfolio constraints allow small position but the trade\u2019s risk\u2011reward profile is weak."
+    },
+    "corrections_made": "Revised recommendation to HOLD based on recent poor accuracy and high leverage; lowered confidence to Medium; removed over\u2011optimistic target; adjusted price predictions to reflect weak trend.",
     "verified_next_day": null,
     "verified_next_week": null
   }

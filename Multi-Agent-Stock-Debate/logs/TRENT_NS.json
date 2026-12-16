@@ -2000,7 +2000,11 @@
       "direction_correct": false,
       "error_pct": -2.22
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 3126.5,
+      "direction_correct": false,
+      "error_pct": -7.36
+    }
   },
   {
     "date": "2026-12-10",
@@ -2095,6 +2099,31 @@
       "Risk": "Position would be limited to 5% of portfolio; stop\u2011loss at ~\u20b93,300 would cap losses but current market conditions suggest caution."
     },
     "corrections_made": "Fixed stop\u2011loss calculation (3% above entry is \u20b93,290, not \u20b93,300); corrected position size typo (2% of $100k is $2,000, not $200k); adjusted technical interpretation of RSI and MACD; overall recommendation changed from short to HOLD due to mixed signals and moderate track record.",
+    "verified_next_day": {
+      "actual_price": 3126.5,
+      "direction_correct": true,
+      "error_pct": -1.68
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-16",
+    "price_at_prediction": 3126.5,
+    "recommendation": "HOLD",
+    "confidence": "Low",
+    "predicted_next_day_price": 3110.0,
+    "predicted_next_week_price": 3050.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "High trailing and forward P/E indicate overvaluation; modest debt and solid ROE but low dividend yield reduce attractiveness.",
+      "Technical": "Price below 20\u2011day SMA, MACD below signal, RSI near neutral; weak short\u2011term momentum but still above 50\u2011day SMA.",
+      "Sentiment": "No recent news; sentiment neutral.",
+      "Bull": "Strong revenue growth and ROE could support upside if valuation normalizes.",
+      "Bear": "Valuation remains high, short\u2011term bearish signals, limited upside potential.",
+      "Risk": "Portfolio constraint limits position size; high valuation increases downside risk."
+    },
+    "corrections_made": "Fixed erroneous trade size claim (2% of portfolio equity) and noted that the proposal exceeded the 5% exposure limit; omitted unsupported bullish claims about 3\u2011month gain as a decisive factor.",
     "verified_next_day": null,
     "verified_next_week": null
   }

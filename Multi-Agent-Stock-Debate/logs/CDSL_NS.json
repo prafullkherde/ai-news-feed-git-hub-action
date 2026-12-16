@@ -2078,6 +2078,31 @@
       "Risk": "Portfolio constraint limits exposure; past accuracy for this ticker is low (50% next\u2011day, 43% next\u2011week)."
     },
     "corrections_made": "Adjusted trade size to comply with 5% portfolio limit; corrected MACD interpretation to bearish; omitted unrealistic target based on forward\u2011PE; clarified that 20\u2011day SMA is above current price, not below.",
+    "verified_next_day": {
+      "actual_price": 1401.5,
+      "direction_correct": false,
+      "error_pct": -1.65
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-16",
+    "price_at_prediction": 1401.5,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 1405.0,
+    "predicted_next_week_price": 1420.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "Strong profitability and low leverage but high valuation (PE>50) and modest dividend yield suggest limited upside; earnings growth is positive but not enough to justify a bullish stance given recent regulatory penalty.",
+      "Technical": "Price below 20\u2011day SMA and MACD below signal line indicate short\u2011term bearish bias; 50\u2011day SMA support is present but not strong enough to overcome near\u2011term weakness.",
+      "Sentiment": "Mixed headlines with regulatory penalty and cautious tone outweigh earnings optimism; overall sentiment leans toward caution.",
+      "Bull": "Forward P/E lower than trailing P/E hints at earnings acceleration; long\u2011term trend above 50\u2011day SMA.",
+      "Bear": "Current price below 20\u2011day SMA, MACD bearish divergence, high valuation relative to sector, and regulatory risk support a neutral stance.",
+      "Risk": "Portfolio constraints limit position size; recent prediction accuracy is low (49% next\u2011day, 43% next\u2011week) so a conservative HOLD is prudent."
+    },
+    "corrections_made": "Adjusted trade proposal size to comply with 5% portfolio limit; removed unrealistic 5% market\u2011cap stake; switched recommendation from BUY to HOLD based on weak short\u2011term technicals and low prediction accuracy.",
     "verified_next_day": null,
     "verified_next_week": null
   }

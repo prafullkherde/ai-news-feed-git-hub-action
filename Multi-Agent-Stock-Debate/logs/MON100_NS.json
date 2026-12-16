@@ -1998,6 +1998,31 @@
       "Risk": "Position size is minimal but the trade would expose the portfolio to a potential 5% loss if the stock continues to decline; given the low next\u2011week direction accuracy (46%) and modest track record, a HOLD is safer."
     },
     "corrections_made": "Overstated bullish potential by ignoring the 3\u2011month loss and negative MACD; corrected recommendation to HOLD based on weak track record and bearish technicals.",
+    "verified_next_day": {
+      "actual_price": 292.86,
+      "direction_correct": false,
+      "error_pct": -1.06
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-16",
+    "price_at_prediction": 292.86,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 292.0,
+    "predicted_next_week_price": 285.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "Trailing PE of 29.62 is above typical Indian average; lack of other fundamentals limits upside case.",
+      "Technical": "Price below both 20\u2011day and 50\u2011day SMAs, negative MACD, RSI near neutral, 12% 3\u2011month decline \u2013 all bearish signals.",
+      "Sentiment": "No recent news; sentiment neutral.",
+      "Bull": "Support at SMAs could cap decline but no strong momentum to reach them.",
+      "Bear": "Consistent negative indicators and limited volatility reduce probability of rebound.",
+      "Risk": "Past prediction accuracy low; risk of loss outweighs potential gain."
+    },
+    "corrections_made": "Overrode Executor\u2019s bullish trade proposal and corrected the bearish assessment by noting the lack of supporting fundamentals and the weak technicals; aligned recommendation with portfolio constraints and track record.",
     "verified_next_day": null,
     "verified_next_week": null
   }
