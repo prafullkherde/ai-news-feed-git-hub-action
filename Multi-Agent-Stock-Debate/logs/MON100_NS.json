@@ -1903,7 +1903,11 @@
       "direction_correct": false,
       "error_pct": 1.49
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 291.78,
+      "direction_correct": true,
+      "error_pct": 0.61
+    }
   },
   {
     "date": "2026-12-10",
@@ -1928,7 +1932,11 @@
       "direction_correct": true,
       "error_pct": -0.67
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 291.61,
+      "direction_correct": true,
+      "error_pct": -1.15
+    }
   },
   {
     "date": "2026-12-11",
@@ -2023,7 +2031,11 @@
       "Risk": "Past prediction accuracy low; risk of loss outweighs potential gain."
     },
     "corrections_made": "Overrode Executor\u2019s bullish trade proposal and corrected the bearish assessment by noting the lack of supporting fundamentals and the weak technicals; aligned recommendation with portfolio constraints and track record.",
-    "verified_next_day": null,
+    "verified_next_day": {
+      "actual_price": 291.61,
+      "direction_correct": true,
+      "error_pct": -0.13
+    },
     "verified_next_week": null
   },
   {
@@ -2044,6 +2056,31 @@
       "Risk": "Position size would exceed the 5% portfolio limit if a trade were entered. The lack of clear upside and modest volatility increase the risk of a further decline."
     },
     "corrections_made": "None",
+    "verified_next_day": {
+      "actual_price": 291.61,
+      "direction_correct": true,
+      "error_pct": -0.13
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-17",
+    "price_at_prediction": 291.61,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 292.0,
+    "predicted_next_week_price": 295.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "Trailing P/E of 23.58 is only a single metric; without market cap, revenue growth, or profitability data, no solid valuation conclusion can be drawn. The assumption that this level is \u201cmoderate\u201d is unsupported without sector context.",
+      "Technical": "The stock is below both 20\u2011 and 50\u2011day SMAs and has an oversold RSI, but the MACD is also negative and the 3\u2011month return is -11.8%. These signals suggest continued weakness rather than a guaranteed mean\u2011reversion. The proposed stop at 286.30 is based on a 1.5\u00d7 volatility rule, but with volatility only 1.47% the stop is very tight and may trigger on normal price swings.",
+      "Sentiment": "No recent headlines were returned; sentiment cannot be assessed. Assuming neutral sentiment is speculative.",
+      "Bull": "The bullish case overstates the likelihood of a rebound solely from oversold RSI and SMA discounts. Historical data shows only 57% next\u2011day accuracy and 48% next\u2011week accuracy for this ticker, indicating high uncertainty.",
+      "Bear": "The bearish case correctly notes the lack of growth data and sustained downtrend, but it assumes further decline without considering possible reversal. The 3\u2011month decline alone does not guarantee continuation.",
+      "Risk": "The trade size of 2% is within limits, but the tight stop may lead to frequent whipsaws. Given the ticker\u2019s low directional accuracy, a conservative stance is warranted."
+    },
+    "corrections_made": "Overstated bullish potential based on oversold RSI and SMA discounts; removed unsupported claims about valuation being \u2018moderate\u2019; clarified that lack of fundamentals prevents firm conclusions; noted that the stop\u2011loss rule may be too tight given low volatility; adjusted next\u2011day and next\u2011week price predictions to reflect modest upside only.",
     "verified_next_day": null,
     "verified_next_week": null
   }

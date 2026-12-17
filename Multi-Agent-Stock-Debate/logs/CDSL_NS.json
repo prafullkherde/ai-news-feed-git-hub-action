@@ -2008,7 +2008,11 @@
       "direction_correct": false,
       "error_pct": -3.48
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 1416.0,
+      "direction_correct": false,
+      "error_pct": -2.34
+    }
   },
   {
     "date": "2026-12-11",
@@ -2103,7 +2107,11 @@
       "Risk": "Portfolio constraints limit position size; recent prediction accuracy is low (49% next\u2011day, 43% next\u2011week) so a conservative HOLD is prudent."
     },
     "corrections_made": "Adjusted trade proposal size to comply with 5% portfolio limit; removed unrealistic 5% market\u2011cap stake; switched recommendation from BUY to HOLD based on weak short\u2011term technicals and low prediction accuracy.",
-    "verified_next_day": null,
+    "verified_next_day": {
+      "actual_price": 1416.0,
+      "direction_correct": true,
+      "error_pct": 0.78
+    },
     "verified_next_week": null
   },
   {
@@ -2124,6 +2132,31 @@
       "Risk": "Given the low next\u2011day (49%) and next\u2011week (43%) direction accuracy for this ticker, a conservative stance is prudent. The portfolio constraints allow a small position, but the risk\u2011reward profile does not justify a new long position."
     },
     "corrections_made": "Overstated bullish valuation; corrected recommendation to HOLD; adjusted price predictions to reflect weak momentum; acknowledged low predictive accuracy.",
+    "verified_next_day": {
+      "actual_price": 1416.0,
+      "direction_correct": true,
+      "error_pct": 0.07
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-17",
+    "price_at_prediction": 1416.0,
+    "recommendation": "HOLD",
+    "confidence": "Low",
+    "predicted_next_day_price": 1408.5,
+    "predicted_next_week_price": 1395.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "High valuation (P/E 58.6, P/B 14.9) relative to peers and modest growth prospects; low dividend yield offers little income support.",
+      "Technical": "Price below 20\u2011day SMA and MACD bearish crossover indicate short\u2011term weakness; RSI near 43 suggests no oversold condition; 3\u2011month return modest and volatility low.",
+      "Sentiment": "Mixed headlines with one regulatory penalty; earnings calls positive but not enough to offset valuation concerns.",
+      "Bull": "Strong profitability metrics and clean balance sheet could support earnings growth, but valuation remains stretched.",
+      "Bear": "High P/E/P/B, limited upside momentum, regulatory risk, and low dividend yield undermine upside potential.",
+      "Risk": "Short\u2011term bearish technicals and high valuation increase downside risk; portfolio constraints allow small position but risk\u2011reward not attractive."
+    },
+    "corrections_made": "Fixed trade size calculation (2% of \u20b9100k = \u20b92,000, not \u20b92.5m); corrected stop\u2011loss logic (should be below entry, not above); removed unrealistic reward\u2011to\u2011risk ratio; adjusted recommendation to HOLD based on weak technicals and high valuation.",
     "verified_next_day": null,
     "verified_next_week": null
   }

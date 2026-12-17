@@ -2029,7 +2029,11 @@
       "direction_correct": true,
       "error_pct": -0.73
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 3221.0,
+      "direction_correct": false,
+      "error_pct": -2.39
+    }
   },
   {
     "date": "2026-12-11",
@@ -2124,7 +2128,11 @@
       "Risk": "Portfolio constraint limits position size; high valuation increases downside risk."
     },
     "corrections_made": "Fixed erroneous trade size claim (2% of portfolio equity) and noted that the proposal exceeded the 5% exposure limit; omitted unsupported bullish claims about 3\u2011month gain as a decisive factor.",
-    "verified_next_day": null,
+    "verified_next_day": {
+      "actual_price": 3221.0,
+      "direction_correct": false,
+      "error_pct": 3.57
+    },
     "verified_next_week": null
   },
   {
@@ -2145,6 +2153,31 @@
       "Risk": "Given the portfolio constraints (5% max exposure) and the high price per share, a position would consume a large portion of the portfolio, increasing concentration risk. The recent track record suggests moderate accuracy, so a cautious stance is warranted."
     },
     "corrections_made": "Corrected the trade proposal sizing to respect portfolio limits; removed overstated bullish narrative; adjusted next\u2011day and next\u2011week price estimates to reflect bearish technical signals.",
+    "verified_next_day": {
+      "actual_price": 3221.0,
+      "direction_correct": false,
+      "error_pct": 5.95
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-17",
+    "price_at_prediction": 3221.0,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 3210.0,
+    "predicted_next_week_price": 3300.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "High trailing and forward P/E indicate overvaluation; modest profit margin and low dividend yield reduce attractiveness; strong ROE and revenue growth are positive but may not offset valuation risk.",
+      "Technical": "Price below 20\u2011day SMA and MACD below signal line suggest short\u2011term bearish bias, yet above 50\u2011day SMA and RSI near neutral; volatility low, so sharp moves unlikely.",
+      "Sentiment": "No recent news; sentiment neutral.",
+      "Bull": "Large market cap, strong ROE, revenue growth, low debt; could support upside if valuation compresses.",
+      "Bear": "High P/E, high price\u2011to\u2011book, weak margin, bearish technical signals; risk of pullback.",
+      "Risk": "Recent SELL call failed; portfolio constraints limit position size; conservative stance recommended."
+    },
+    "corrections_made": "Adjusted notional calculation to match portfolio value; removed unrealistic trade size; acknowledged lack of sentiment data; corrected technical interpretation of MACD sign.",
     "verified_next_day": null,
     "verified_next_week": null
   }

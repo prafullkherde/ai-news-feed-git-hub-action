@@ -1946,7 +1946,11 @@
       "direction_correct": false,
       "error_pct": -2.87
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 33.92,
+      "direction_correct": false,
+      "error_pct": -6.3
+    }
   },
   {
     "date": "2026-12-11",
@@ -2041,7 +2045,11 @@
       "Risk": "High leverage, zero dividend, and recent sharp decline increase downside risk; portfolio constraints allow small position but the trade\u2019s risk\u2011reward profile is weak."
     },
     "corrections_made": "Revised recommendation to HOLD based on recent poor accuracy and high leverage; lowered confidence to Medium; removed over\u2011optimistic target; adjusted price predictions to reflect weak trend.",
-    "verified_next_day": null,
+    "verified_next_day": {
+      "actual_price": 33.92,
+      "direction_correct": true,
+      "error_pct": 0.36
+    },
     "verified_next_week": null
   },
   {
@@ -2062,6 +2070,31 @@
       "Risk": "Portfolio constraints prohibit a significant position; high leverage and recent price decline increase downside risk."
     },
     "corrections_made": "None",
+    "verified_next_day": {
+      "actual_price": 33.92,
+      "direction_correct": false,
+      "error_pct": 0.65
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-17",
+    "price_at_prediction": 33.92,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 33.8,
+    "predicted_next_week_price": 34.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "Suzlon has solid profitability (12% margin, 25% revenue growth) but high leverage (D/E 6.55) and no dividend, indicating risk if cash flows weaken. Forward P/E 16.6 is modest but not a clear bargain relative to peers.",
+      "Technical": "Price is below both 20\u2011day and 50\u2011day SMAs and RSI is 19.1, yet the recent 20\u2011month decline of ~21% and negative MACD suggest a continued downtrend. The oversold reading may be a temporary dip rather than a reversal signal.",
+      "Sentiment": "Recent headlines are positive, but they are limited to a few large orders and a blade plant announcement. Market sentiment may not be strong enough to override the technical weakness.",
+      "Bull": "The forward P/E and revenue growth could support a modest upside, but the current price is still far below moving averages and the debt load is a concern.",
+      "Bear": "High D/E, negative MACD, and a 20\u2011month decline indicate downside risk. The lack of a dividend and potential project delays could hurt earnings.",
+      "Risk": "Leverage, lack of dividend, and a weak technical picture increase downside risk. A conservative stance is warranted given the mixed signals."
+    },
+    "corrections_made": "Overstated the likelihood of an immediate rebound from oversold conditions; removed the assumption that the 50\u2011day SMA is a guaranteed upside target; adjusted recommendation to HOLD based on mixed fundamental and technical signals and recent track record.",
     "verified_next_day": null,
     "verified_next_week": null
   }
