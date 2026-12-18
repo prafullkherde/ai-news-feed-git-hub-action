@@ -2037,7 +2037,11 @@
       "direction_correct": false,
       "error_pct": 3.36
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 1416.3,
+      "direction_correct": false,
+      "error_pct": 3.0
+    }
   },
   {
     "date": "2026-12-12",
@@ -2062,7 +2066,11 @@
       "direction_correct": true,
       "error_pct": -0.25
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 1416.3,
+      "direction_correct": false,
+      "error_pct": -2.32
+    }
   },
   {
     "date": "2026-12-15",
@@ -2157,6 +2165,31 @@
       "Risk": "Short\u2011term bearish technicals and high valuation increase downside risk; portfolio constraints allow small position but risk\u2011reward not attractive."
     },
     "corrections_made": "Fixed trade size calculation (2% of \u20b9100k = \u20b92,000, not \u20b92.5m); corrected stop\u2011loss logic (should be below entry, not above); removed unrealistic reward\u2011to\u2011risk ratio; adjusted recommendation to HOLD based on weak technicals and high valuation.",
+    "verified_next_day": {
+      "actual_price": 1416.3,
+      "direction_correct": false,
+      "error_pct": 0.55
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-18",
+    "price_at_prediction": 1416.3,
+    "recommendation": "HOLD",
+    "confidence": "Medium",
+    "predicted_next_day_price": 1415.0,
+    "predicted_next_week_price": 1420.0,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "CDSL shows strong profitability and low leverage but valuation multiples (P/E, P/B) are high relative to peers, suggesting limited upside. Dividend yield is low and earnings growth is moderate. Overall fundamentals are solid but not compelling enough for a buy.",
+      "Technical": "Price is just below the 20\u2011day SMA and above the 50\u2011day SMA, indicating a short\u2011term pullback within a longer\u2011term uptrend. RSI is near 37, not yet oversold. MACD is below its signal line but the divergence is mild. Volatility is low, so large moves are unlikely. Technicals do not provide a clear bullish case.",
+      "Sentiment": "Mixed headlines \u2013 two earnings positives and two cautionary stories. No strong market sentiment shift detected. Regulatory risk is present but not materialized yet.",
+      "Bull": "Forward P/E lower than trailing P/E suggests some upside, but valuation remains high. Long\u2011term trend is positive. However, technical weakness and high valuation temper the bullish case.",
+      "Bear": "Price below 20\u2011day SMA and MACD bearish crossover raise short\u2011term downside risk. High valuation and regulatory risk add bearish bias. Yet the stock remains above 50\u2011day SMA and volatility is low, limiting sharp declines.",
+      "Risk": "Portfolio constraints prohibit any position beyond 5\u202f% of \u20b9100,000. Previous calls for CDSL were incorrect 50\u202f% of the time next\u2011day and 41\u202f% next\u2011week, indicating high uncertainty. A hold position avoids overexposure to a volatile and high\u2011valuation stock."
+    },
+    "corrections_made": "Overstated bullish case by ignoring high valuation; corrected technical assessment to reflect mild bearish signals; removed unrealistic trade proposal exceeding portfolio limits; adjusted predictions to conservative range based on recent performance and low volatility.",
     "verified_next_day": null,
     "verified_next_week": null
   }

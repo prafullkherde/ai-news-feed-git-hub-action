@@ -1975,7 +1975,11 @@
       "direction_correct": true,
       "error_pct": 0.42
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 33.46,
+      "direction_correct": false,
+      "error_pct": -1.59
+    }
   },
   {
     "date": "2026-12-12",
@@ -2000,7 +2004,11 @@
       "direction_correct": true,
       "error_pct": -0.47
     },
-    "verified_next_week": null
+    "verified_next_week": {
+      "actual_price": 33.46,
+      "direction_correct": true,
+      "error_pct": 1.39
+    }
   },
   {
     "date": "2026-12-15",
@@ -2095,6 +2103,31 @@
       "Risk": "Leverage, lack of dividend, and a weak technical picture increase downside risk. A conservative stance is warranted given the mixed signals."
     },
     "corrections_made": "Overstated the likelihood of an immediate rebound from oversold conditions; removed the assumption that the 50\u2011day SMA is a guaranteed upside target; adjusted recommendation to HOLD based on mixed fundamental and technical signals and recent track record.",
+    "verified_next_day": {
+      "actual_price": 33.46,
+      "direction_correct": true,
+      "error_pct": -1.01
+    },
+    "verified_next_week": null
+  },
+  {
+    "date": "2026-12-18",
+    "price_at_prediction": 33.46,
+    "recommendation": "SELL",
+    "confidence": "Medium",
+    "predicted_next_day_price": 32.8,
+    "predicted_next_week_price": 31.5,
+    "proposed_position_pct": 0,
+    "position_value": 0.0,
+    "why": {
+      "Fundamental": "High debt\u2011to\u2011equity (6.55) and zero dividend yield raise concerns about financial flexibility; forward P/E 16.42 is modest but not a strong upside driver.",
+      "Technical": "Price below 20\u2011day and 50\u2011day SMAs, RSI 11.75 indicates deep oversold but also potential for continued decline; MACD negative confirms bearish momentum.",
+      "Sentiment": "Positive order flow exists, but the overall market sentiment remains cautious due to sector volatility and lack of dividend income.",
+      "Bull": "The bullish case overstates the impact of new contracts and assumes a rapid earnings turnaround that is not supported by current cash flow trends.",
+      "Bear": "The bearish case correctly highlights high leverage and limited upside from valuation; however, it underestimates potential short\u2011term support from new contracts.",
+      "Risk": "Low volatility (2%) may mask underlying weakness; a stop\u2011loss near 35.13 would still expose the position to a 2% loss, which is significant given the portfolio constraints."
+    },
+    "corrections_made": "Overstated bullish upside by citing 15% target; corrected recommendation to SELL based on high leverage, negative technicals, and modest valuation. Adjusted price predictions to reflect likely short\u2011term decline. Removed unrealistic trade proposal exceeding portfolio limits.",
     "verified_next_day": null,
     "verified_next_week": null
   }
