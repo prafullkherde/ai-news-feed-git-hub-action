@@ -1,6 +1,14 @@
 name: Stock Debate
 
 on:
+  # Scheduled runs are paused temporarily to control Actions usage. The former
+  # weekday schedule consumed about 10-11 runner minutes per run and was the
+  # largest recurring workflow in this repository. Keep the schedule here as
+  # commented context so it can be restored deliberately after quota review.
+  # schedule:
+  #   - cron: '0 13 * * 1-5'
+  #
+  # Manual dispatch remains available for intentional runs or testing.
   workflow_dispatch: {}
   # ^ Prefer this over waiting for a scheduled time when you want to test
   # right now — go to Actions tab -> Stock Debate -> Run workflow. Instant,
