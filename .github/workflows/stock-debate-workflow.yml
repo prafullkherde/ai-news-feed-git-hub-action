@@ -1,15 +1,14 @@
 name: Stock Debate
 
 on:
-  schedule:
-    # Real daily run: NSE closes 15:30 IST (10:00 UTC). 13:00 UTC = 18:30
-    # IST gives ~3hrs buffer for Yahoo Finance's data to settle after close
-    # — running right at/before close risks fetching incomplete same-day data.
-    - cron: '0 13 * * 1-5'
-    # TEMPORARY — 7am IST test trigger. Remove this line once you've
-    # confirmed a run works; it has no purpose after that, and every extra
-    # run burns real quota for no benefit (see README's quota-math note).
-    # - cron: '30 1 * * 1-5' -- this is causing Both smoking guns line up: the leftover "TEMPORARY" cron and the exact same-minute collision, three days running.
+  # Scheduled runs are paused temporarily to control Actions usage. The former
+  # weekday schedule consumed about 10-11 runner minutes per run and was the
+  # largest recurring workflow in this repository. Keep the schedule here as
+  # commented context so it can be restored deliberately after quota review.
+  # schedule:
+  #   - cron: '0 13 * * 1-5'
+  #
+  # Manual dispatch remains available for intentional runs or testing.
   workflow_dispatch: {}
   # ^ Prefer this over waiting for a scheduled time when you want to test
   # right now — go to Actions tab -> Stock Debate -> Run workflow. Instant,
