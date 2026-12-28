@@ -1,6 +1,6 @@
 {
   "angular/angular": {
-    "phase": "Maintenance",
+    "phase": "Breakout",
     "history": [
       {
         "date": "2026-08-30",
@@ -153,6 +153,10 @@
       {
         "date": "2026-12-24",
         "stars": 101538
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 101646
       }
     ],
     "contributors": [
@@ -162,8 +166,8 @@
       "angular-robot",
       "atscott"
     ],
-    "velocity": -24.7,
-    "snapshots": 38
+    "velocity": 27.0,
+    "snapshots": 39
   },
   "spring-projects/spring-boot": {
     "phase": "Popularizing",
@@ -319,6 +323,10 @@
       {
         "date": "2026-12-24",
         "stars": 82056
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 82157
       }
     ],
     "contributors": [
@@ -328,11 +336,11 @@
       "mhalbritter",
       "mbhave"
     ],
-    "velocity": 11.0,
-    "snapshots": 38
+    "velocity": 25.2,
+    "snapshots": 39
   },
   "vercel/next.js": {
-    "phase": "Maintenance",
+    "phase": "Breakout",
     "history": [
       {
         "date": "2026-08-30",
@@ -485,6 +493,10 @@
       {
         "date": "2026-12-24",
         "stars": 144005
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 144145
       }
     ],
     "contributors": [
@@ -494,8 +506,8 @@
       "vercel-release-bot",
       "huozhi"
     ],
-    "velocity": -28.7,
-    "snapshots": 38
+    "velocity": 35.0,
+    "snapshots": 39
   },
   "HKUDS/Vibe-Trading": {
     "phase": "Popularizing",
@@ -651,6 +663,10 @@
       {
         "date": "2026-12-24",
         "stars": 43270
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 44451
       }
     ],
     "contributors": [
@@ -660,8 +676,8 @@
       "Shizoqua",
       "rudycelekli"
     ],
-    "velocity": 689.7,
-    "snapshots": 38
+    "velocity": 295.2,
+    "snapshots": 39
   },
   "blader/humanizer": {
     "phase": "Popularizing",
@@ -817,6 +833,10 @@
       {
         "date": "2026-12-24",
         "stars": 84030
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 85191
       }
     ],
     "contributors": [
@@ -826,8 +846,8 @@
       "iglm",
       "Kutomore"
     ],
-    "velocity": 323.0,
-    "snapshots": 38
+    "velocity": 290.2,
+    "snapshots": 39
   },
   "herdrdev/herdr": {
     "phase": "Popularizing",
@@ -983,6 +1003,10 @@
       {
         "date": "2026-12-24",
         "stars": 56307
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 56715
       }
     ],
     "contributors": [
@@ -992,8 +1016,8 @@
       "kangal-bot",
       "minatoaquaMK2"
     ],
-    "velocity": 77.3,
-    "snapshots": 38
+    "velocity": 102.0,
+    "snapshots": 39
   },
   "block/buzz": {
     "phase": "Popular",
@@ -1149,6 +1173,10 @@
       {
         "date": "2026-12-24",
         "stars": 38214
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 38242
       }
     ],
     "contributors": [
@@ -1158,8 +1186,8 @@
       "brow",
       "klopez4212"
     ],
-    "velocity": 9.0,
-    "snapshots": 38
+    "velocity": 7.0,
+    "snapshots": 39
   },
   "google-antigravity/antigravity-sdk-python": {
     "phase": "Popularizing",
@@ -1315,6 +1343,10 @@
       {
         "date": "2026-12-24",
         "stars": 4737
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 4816
       }
     ],
     "contributors": [
@@ -1324,11 +1356,11 @@
       "kibergus",
       "whhone"
     ],
-    "velocity": 20.3,
-    "snapshots": 38
+    "velocity": 19.8,
+    "snapshots": 39
   },
   "KKKKhazix/human-writing": {
-    "phase": "Breakout",
+    "phase": "Popularizing",
     "history": [
       {
         "date": "2026-08-30",
@@ -1481,6 +1513,10 @@
       {
         "date": "2026-12-24",
         "stars": 5093
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 5134
       }
     ],
     "contributors": [
@@ -1489,11 +1525,11 @@
       "TZPlus",
       "qshanx"
     ],
-    "velocity": 15.0,
-    "snapshots": 38
+    "velocity": 10.2,
+    "snapshots": 39
   },
   "dataelement/dsh-desktop": {
-    "phase": "Maintenance",
+    "phase": "Breakout",
     "history": [
       {
         "date": "2026-08-30",
@@ -1646,6 +1682,10 @@
       {
         "date": "2026-12-24",
         "stars": 18978
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 19197
       }
     ],
     "contributors": [
@@ -1655,11 +1695,11 @@
       "Fairy-happy",
       "SuperstructureJH"
     ],
-    "velocity": -649.3,
-    "snapshots": 38
+    "velocity": 54.8,
+    "snapshots": 39
   },
   "kubernetes/kubernetes": {
-    "phase": "Maintenance",
+    "phase": "Breakout",
     "history": [
       {
         "date": "2026-08-30",
@@ -1812,6 +1852,10 @@
       {
         "date": "2026-12-24",
         "stars": 127797
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 127967
       }
     ],
     "contributors": [
@@ -1821,8 +1865,8 @@
       "wojtek-t",
       "brendandburns"
     ],
-    "velocity": -17.7,
-    "snapshots": 38
+    "velocity": 42.5,
+    "snapshots": 39
   },
   "pathwaycom/arc-task-gen": {
     "phase": "Maintenance",
@@ -1978,16 +2022,20 @@
       {
         "date": "2026-12-24",
         "stars": 10750
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 10740
       }
     ],
     "contributors": [
       "ludovicPathway"
     ],
-    "velocity": -3.3,
-    "snapshots": 38
+    "velocity": -2.5,
+    "snapshots": 39
   },
   "plannotator/effective-html": {
-    "phase": "Popular",
+    "phase": "Early Signal",
     "history": [
       {
         "date": "2026-08-30",
@@ -2140,17 +2188,21 @@
       {
         "date": "2026-12-24",
         "stars": 4481
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 4507
       }
     ],
     "contributors": [
       "backnotprop",
       "velaswami",
+      "yotamleo",
       "ll88762543-dotcom",
-      "jkklee",
-      "yotamleo"
+      "jkklee"
     ],
-    "velocity": 4.0,
-    "snapshots": 38
+    "velocity": 6.5,
+    "snapshots": 39
   },
   "MadsLorentzen/ai-job-search": {
     "phase": "Popularizing",
@@ -2306,6 +2358,10 @@
       {
         "date": "2026-12-24",
         "stars": 77002
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 77276
       }
     ],
     "contributors": [
@@ -2315,11 +2371,11 @@
       "oscarbol09",
       "jakob1379"
     ],
-    "velocity": 97.0,
-    "snapshots": 38
+    "velocity": 68.5,
+    "snapshots": 39
   },
   "mreflow/control-center": {
-    "phase": "Early Signal",
+    "phase": "Maintenance",
     "history": [
       {
         "date": "2026-08-30",
@@ -2472,16 +2528,20 @@
       {
         "date": "2026-12-24",
         "stars": 243
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 243
       }
     ],
     "contributors": [
       "mreflow"
     ],
-    "velocity": 0.3,
-    "snapshots": 38
+    "velocity": 0.0,
+    "snapshots": 39
   },
   "abi/screenshot-to-code": {
-    "phase": "Popularizing",
+    "phase": "Popular",
     "history": [
       {
         "date": "2026-08-30",
@@ -2634,6 +2694,10 @@
       {
         "date": "2026-12-24",
         "stars": 81926
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 81960
       }
     ],
     "contributors": [
@@ -2643,11 +2707,11 @@
       "kachbit",
       "justindhillon"
     ],
-    "velocity": 15.7,
-    "snapshots": 38
+    "velocity": 8.5,
+    "snapshots": 39
   },
   "holaboss-ai/holaOS": {
-    "phase": "Maintenance",
+    "phase": "Early Signal",
     "history": [
       {
         "date": "2026-08-30",
@@ -2800,6 +2864,10 @@
       {
         "date": "2026-12-24",
         "stars": 11253
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 11259
       }
     ],
     "contributors": [
@@ -2809,11 +2877,11 @@
       "wakqasahmed",
       "QinXi-ai"
     ],
-    "velocity": -0.7,
-    "snapshots": 38
+    "velocity": 1.5,
+    "snapshots": 39
   },
   "denoland/deno": {
-    "phase": "Maintenance",
+    "phase": "Breakout",
     "history": [
       {
         "date": "2026-08-30",
@@ -2966,6 +3034,10 @@
       {
         "date": "2026-12-24",
         "stars": 109072
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 109130
       }
     ],
     "contributors": [
@@ -2975,8 +3047,8 @@
       "littledivy",
       "nayeemrmn"
     ],
-    "velocity": -24.7,
-    "snapshots": 38
+    "velocity": 14.5,
+    "snapshots": 39
   },
   "eternityspring/shuohao-skills": {
     "phase": "Popularizing",
@@ -3132,6 +3204,10 @@
       {
         "date": "2026-12-24",
         "stars": 7973
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 8087
       }
     ],
     "contributors": [
@@ -3141,8 +3217,8 @@
       "zqyhimself",
       "chudongvip"
     ],
-    "velocity": 35.3,
-    "snapshots": 38
+    "velocity": 28.5,
+    "snapshots": 39
   },
   "HKUDS/DeepTutor": {
     "phase": "Popularizing",
@@ -3298,6 +3374,10 @@
       {
         "date": "2026-12-24",
         "stars": 68997
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 69595
       }
     ],
     "contributors": [
@@ -3307,8 +3387,8 @@
       "Pinkllow",
       "ZQR1101"
     ],
-    "velocity": 160.3,
-    "snapshots": 38
+    "velocity": 149.5,
+    "snapshots": 39
   },
   "aquasecurity/trivy": {
     "phase": "Popularizing",
@@ -3464,6 +3544,10 @@
       {
         "date": "2026-12-24",
         "stars": 41342
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 41451
       }
     ],
     "contributors": [
@@ -3473,8 +3557,8 @@
       "simar7",
       "afdesk"
     ],
-    "velocity": 29.7,
-    "snapshots": 38
+    "velocity": 27.2,
+    "snapshots": 39
   },
   "MudCosmetologist/Autocad-Software": {
     "phase": "Maintenance",
@@ -3664,6 +3748,10 @@
       {
         "date": "2026-12-24",
         "stars": 5566
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 5589
       }
     ],
     "contributors": [
@@ -3671,10 +3759,10 @@
       "hairyf",
       "HuanLinOTO",
       "UNscientific-9",
-      "yanzhaohui1999"
+      "hairyfbot"
     ],
-    "velocity": 7.0,
-    "snapshots": 38
+    "velocity": 5.8,
+    "snapshots": 39
   },
   "multica-ai/multica": {
     "phase": "Popularizing",
@@ -3830,6 +3918,10 @@
       {
         "date": "2026-12-24",
         "stars": 61609
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 62066
       }
     ],
     "contributors": [
@@ -3839,8 +3931,8 @@
       "ldnvnbl",
       "pseudoyu"
     ],
-    "velocity": 154.3,
-    "snapshots": 38
+    "velocity": 114.2,
+    "snapshots": 39
   },
   "agentscope-ai/QwenPaw": {
     "phase": "Popularizing",
@@ -3996,6 +4088,10 @@
       {
         "date": "2026-12-24",
         "stars": 38710
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 38790
       }
     ],
     "contributors": [
@@ -4005,8 +4101,8 @@
       "hongxicheng",
       "xieyxclack"
     ],
-    "velocity": 34.7,
-    "snapshots": 38
+    "velocity": 20.0,
+    "snapshots": 39
   },
   "Tianyu199509/DeskBox": {
     "phase": "Popularizing",
@@ -4162,13 +4258,17 @@
       {
         "date": "2026-12-24",
         "stars": 11865
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 12104
       }
     ],
     "contributors": [
       "Tianyu199509"
     ],
-    "velocity": 79.7,
-    "snapshots": 38
+    "velocity": 59.8,
+    "snapshots": 39
   },
   "kaifcodec/user-scanner": {
     "phase": "Popular",
@@ -4324,6 +4424,10 @@
       {
         "date": "2026-12-24",
         "stars": 6151
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 6172
       }
     ],
     "contributors": [
@@ -4333,11 +4437,11 @@
       "VamatoHD",
       "json-hunter07"
     ],
-    "velocity": 6.0,
-    "snapshots": 38
+    "velocity": 5.2,
+    "snapshots": 39
   },
   "deeplethe/utopia": {
-    "phase": "Maintenance",
+    "phase": "Breakout",
     "history": [
       {
         "date": "2026-08-30",
@@ -4490,6 +4594,10 @@
       {
         "date": "2026-12-24",
         "stars": 7159
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 7775
       }
     ],
     "contributors": [
@@ -4499,11 +4607,11 @@
       "rudycelekli",
       "Floating-Y"
     ],
-    "velocity": -261.7,
-    "snapshots": 38
+    "velocity": 154.0,
+    "snapshots": 39
   },
   "IBM/mcp-context-forge": {
-    "phase": "Early Signal",
+    "phase": "Popular",
     "history": [
       {
         "date": "2026-08-30",
@@ -4656,6 +4764,10 @@
       {
         "date": "2026-12-24",
         "stars": 5068
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 5087
       }
     ],
     "contributors": [
@@ -4665,8 +4777,8 @@
       "jonpspri",
       "rakdutta"
     ],
-    "velocity": 7.0,
-    "snapshots": 38
+    "velocity": 4.8,
+    "snapshots": 39
   },
   "walkinglabs/learn-harness-engineering": {
     "phase": "Popularizing",
@@ -4822,6 +4934,10 @@
       {
         "date": "2026-12-24",
         "stars": 27505
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 27632
       }
     ],
     "contributors": [
@@ -4831,11 +4947,11 @@
       "luojiyin1987",
       "alecchen"
     ],
-    "velocity": 32.0,
-    "snapshots": 38
+    "velocity": 31.8,
+    "snapshots": 39
   },
   "jhipster/generator-jhipster": {
-    "phase": "Maintenance",
+    "phase": "Early Signal",
     "history": [
       {
         "date": "2026-08-30",
@@ -4988,6 +5104,10 @@
       {
         "date": "2026-12-24",
         "stars": 22475
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 22476
       }
     ],
     "contributors": [
@@ -4997,8 +5117,8 @@
       "deepu105",
       "pascalgrimaud"
     ],
-    "velocity": -0.3,
-    "snapshots": 38
+    "velocity": 0.2,
+    "snapshots": 39
   },
   "rohitg00/ai-engineering-from-scratch": {
     "phase": "Popularizing",
@@ -5154,6 +5274,10 @@
       {
         "date": "2026-12-24",
         "stars": 84040
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 84435
       }
     ],
     "contributors": [
@@ -5163,11 +5287,11 @@
       "thejesh23",
       "thereisnotime"
     ],
-    "velocity": 83.7,
-    "snapshots": 38
+    "velocity": 98.8,
+    "snapshots": 39
   },
   "agentconnect-md/agentconnect": {
-    "phase": "Maintenance",
+    "phase": "Early Signal",
     "history": [
       {
         "date": "2026-08-30",
@@ -5320,20 +5444,24 @@
       {
         "date": "2026-12-24",
         "stars": 1584
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 1588
       }
     ],
     "contributors": [
       "zfy0701",
       "spacedragon",
-      "Poytr1",
       "frozenluo",
+      "Poytr1",
       "joerideturck"
     ],
-    "velocity": 0.7,
-    "snapshots": 38
+    "velocity": 1.0,
+    "snapshots": 39
   },
   "Zeejay0/gathered-scenes-zine-skill": {
-    "phase": "Popular",
+    "phase": "Early Signal",
     "history": [
       {
         "date": "2026-08-30",
@@ -5486,16 +5614,20 @@
       {
         "date": "2026-12-24",
         "stars": 5765
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 5772
       }
     ],
     "contributors": [
       "Zeejay0"
     ],
-    "velocity": 1.3,
-    "snapshots": 38
+    "velocity": 1.8,
+    "snapshots": 39
   },
   "ZzzLc0405/photo-abstract-editorial": {
-    "phase": "Maintenance",
+    "phase": "Early Signal",
     "history": [
       {
         "date": "2026-08-30",
@@ -5648,13 +5780,17 @@
       {
         "date": "2026-12-24",
         "stars": 6225
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 6232
       }
     ],
     "contributors": [
       "ZzzLc0405"
     ],
-    "velocity": 0.7,
-    "snapshots": 38
+    "velocity": 1.8,
+    "snapshots": 39
   },
   "immich-app/immich": {
     "phase": "Popularizing",
@@ -5810,6 +5946,10 @@
       {
         "date": "2026-12-24",
         "stars": 123796
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 124570
       }
     ],
     "contributors": [
@@ -5819,8 +5959,8 @@
       "shenlong-tanwen",
       "mertalev"
     ],
-    "velocity": 157.3,
-    "snapshots": 38
+    "velocity": 193.5,
+    "snapshots": 39
   },
   "addyosmani/agent-skills": {
     "phase": "Popularizing",
@@ -5976,6 +6116,10 @@
       {
         "date": "2026-12-24",
         "stars": 126555
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 127091
       }
     ],
     "contributors": [
@@ -5985,8 +6129,8 @@
       "nucliweb",
       "rudycelekli"
     ],
-    "velocity": 184.7,
-    "snapshots": 38
+    "velocity": 134.0,
+    "snapshots": 39
   },
   "rocketride-org/rocketride-server": {
     "phase": "Maintenance",
@@ -6142,6 +6286,10 @@
       {
         "date": "2026-12-24",
         "stars": 19804
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 19778
       }
     ],
     "contributors": [
@@ -6151,8 +6299,8 @@
       "ryan-t-christensen",
       "krishhgg"
     ],
-    "velocity": -7.3,
-    "snapshots": 38
+    "velocity": -6.5,
+    "snapshots": 39
   },
   "volcengine/OpenViking": {
     "phase": "Popularizing",
@@ -6308,6 +6456,10 @@
       {
         "date": "2026-12-24",
         "stars": 44049
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 44182
       }
     ],
     "contributors": [
@@ -6317,8 +6469,8 @@
       "zhoujh01",
       "r266-tech"
     ],
-    "velocity": 43.0,
-    "snapshots": 38
+    "velocity": 33.2,
+    "snapshots": 39
   },
   "fabric8io/kubernetes-client": {
     "phase": "Maintenance",
@@ -6474,6 +6626,10 @@
       {
         "date": "2026-12-24",
         "stars": 3688
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 3687
       }
     ],
     "contributors": [
@@ -6483,8 +6639,8 @@
       "rohanKanojia",
       "shawkins"
     ],
-    "velocity": -1.0,
-    "snapshots": 38
+    "velocity": -0.2,
+    "snapshots": 39
   },
   "conorbronsdon/avoid-ai-writing": {
     "phase": "Popularizing",
@@ -6640,6 +6796,10 @@
       {
         "date": "2026-12-24",
         "stars": 6964
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 7080
       }
     ],
     "contributors": [
@@ -6649,11 +6809,11 @@
       "claude",
       "rvyyv-n"
     ],
-    "velocity": 37.7,
-    "snapshots": 38
+    "velocity": 29.0,
+    "snapshots": 39
   },
   "apolloconfig/apollo": {
-    "phase": "Early Signal",
+    "phase": "Maintenance",
     "history": [
       {
         "date": "2026-08-30",
@@ -6806,6 +6966,10 @@
       {
         "date": "2026-12-24",
         "stars": 29837
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 29840
       }
     ],
     "contributors": [
@@ -6815,8 +6979,8 @@
       "klboke",
       "hezhangjian"
     ],
-    "velocity": 2.0,
-    "snapshots": 38
+    "velocity": 0.8,
+    "snapshots": 39
   },
   "cactus-compute/needle": {
     "phase": "Discovery",
@@ -6972,13 +7136,17 @@
       {
         "date": "2026-12-24",
         "stars": 18
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 19
       }
     ],
     "contributors": [
       "HenryNdubuaku"
     ],
-    "velocity": 0.0,
-    "snapshots": 38
+    "velocity": 0.2,
+    "snapshots": 39
   },
   "langchain-ai/langchain": {
     "phase": "Popularizing",
@@ -7134,6 +7302,10 @@
       {
         "date": "2026-12-24",
         "stars": 151139
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 151284
       }
     ],
     "contributors": [
@@ -7143,11 +7315,11 @@
       "mdrxy",
       "eyurtsev"
     ],
-    "velocity": 39.3,
-    "snapshots": 38
+    "velocity": 36.2,
+    "snapshots": 39
   },
   "firecrawl/anydoc": {
-    "phase": "Popular",
+    "phase": "Early Signal",
     "history": [
       {
         "date": "2026-08-30",
@@ -7300,6 +7472,10 @@
       {
         "date": "2026-12-24",
         "stars": 24082
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 24112
       }
     ],
     "contributors": [
@@ -7309,7 +7485,7 @@
       "mogery",
       "Andsu-dev"
     ],
-    "velocity": 4.7,
-    "snapshots": 38
+    "velocity": 7.5,
+    "snapshots": 39
   }
 }
